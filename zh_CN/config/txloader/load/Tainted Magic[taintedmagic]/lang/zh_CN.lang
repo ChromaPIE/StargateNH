@@ -10,6 +10,7 @@ text.voidtouched=虚空之触
 
 text.attackdamageequipped=攻击伤害(装备时)
 text.attackdamage=攻击伤害
+text.rangeddamage=Ranged Damage
 text.radius=格半径
 
 text.eldritchsapping=邪术削弱
@@ -30,8 +31,8 @@ focus.upgrade.sanity.text=这个升级能让你不再因邪术球而获得扭曲
 focus.upgrade.bloodlust.name=嗜血
 focus.upgrade.bloodlust.text=这个升级能让法杖核心如水晶匕首般获得嗜血的能力.
 
-focus.upgrade.persistant.name=持续
-focus.upgrade.persistant.text=当你的目标死亡后，魔力碎片将会追踪附近的同类目标
+focus.upgrade.persistent.name=Persistent
+focus.upgrade.persistent.text=When the target of this focus dies, disappears or moves out of range, the missile will seek another target of the same type nearby.
 
 #=========BLOCK NAMES==================
 
