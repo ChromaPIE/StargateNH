@@ -30,11 +30,13 @@ mobsinfo.mobhandler.spawns_everywhere=可生成于各个地点
 mobsinfo.mobhandler.spawns_in=可生成于%d个地点
 mobsinfo.mobhandler.spawns_not_in=除%d个地点外均可生成
 mobsinfo.mobhandler.wither_skeleton_name=Wither Skeleton
+mobsinfo.mobhandler.recipe_name=Mob Info
 
 mobsinfo.villagertradeshandler.name=名称：
 mobsinfo.villagertradeshandler.mod=来源模组：
 mobsinfo.villagertradeshandler.chance=几率：%.2f%%
 mobsinfo.villagertradeshandler.real_chance=每级提升几率：%.2f%%
+mobsinfo.villagertradeshandler.recipe_name=Villager Trades
 
 mobsinfo.mobhandlerinfernal.title=精英怪 - 掉落表
 mobsinfo.mobhandlerinfernal.format=格式：
@@ -47,6 +49,7 @@ mobsinfo.mobhandlerinfernal.ultra=精英掉落 - %.3f%% (%.2f%%)
 mobsinfo.mobhandlerinfernal.inferno=恶魔掉落 - %.3f%% (%.3f%%)
 mobsinfo.mobhandlerinfernal.tooltip_chance=综合期望几率：%.4f%%
 mobsinfo.mobhandlerinfernal.tooltip_chance_always=总是精英怪时，综合期望几率：%.4f%%
+mobsinfo.mobhandlerinfernal.recipe_name=Infernal Drops
 
 mobsinfo.mobhandlerfishing.title=Fishing Loot Table
 mobsinfo.mobhandlerfishing.format=Format:
