@@ -12,9 +12,9 @@ chat.warptheory.minorwarp=没什么反应.
 chat.warptheory.averagewarp=试纸呈现出一种病态的颜色.
 chat.warptheory.majorwarp=试纸碎成了粉屑.
 chat.warptheory.deadlywarp=试纸燃烧起来.
-chat.warptheory.permanentwarp=阴魂不散的扭曲.
-chat.warptheory.normalwarp=一般的扭曲.
-chat.warptheory.tempwarp=浮于表面的扭曲.
+chat.warptheory.warpcounts=（%s永久扭曲，%s普通扭曲，%s临时扭曲）
+chat.warptheory.potionwarning.1=§c§l§n警告§r§c：饮用此药水将重置§l所有扭曲、研究、扫描物品以及已发现要素§r§c！
+chat.warptheory.potionwarning.2=如果你真的确定要重置所有内容，§c请继续保持饮用§l10秒§r§c。
 
 # << Item names >>
 item.warptheory.cleanserminor.name=污秽泪水
@@ -22,6 +22,7 @@ item.warptheory.cleanser.name=纯净泪水
 item.warptheory.amulet.name=净化护身符
 item.warptheory.something.name=块状物
 item.warptheory.paper.name=奥术石蕊试纸
+item.warptheory.oblivionpotion.name=极乐遗忘药水
 
 # << entity names >>
 entity.WarpTheory.taintSheepSafe.name=腐化羊
@@ -36,12 +37,13 @@ tooltip.warptheory.cleanser=咔咔作响
 tooltip.warptheory.amulet=祛除扭曲
 tooltip.warptheory.something=没准能吃...
 tooltip.warptheory.paper=对扭曲产生反应
-tooltip.warptheory.portableshower=Showers off your filth
+tooltip.warptheory.portableshower=洗掉你的污垢
+tooltip.warptheory.oblivionpotion=§c§l§n终极应急预案§r
 
 # << portable shower >>
-tc.research_name.warptheory.portableshower=Portable Shower
-tc.research_text.warptheory.portableshower=A more mundane way to clean your mind
-research.warptheory.portableshower=You realized you still feel crazy when wearing your favorite armor. So you have thought long and hard about the solution for that.....when you were tinkering with your spa, you suddenly had a revelation to yourself, "Why would I not just bath permanently to feel fresh the whole time?" and so, you created this simple amulet, it brews arcane spa water for you, using natural essentia with some vis from the environment.
+tc.research_name.warptheory.portableshower=便携式沐浴器
+tc.research_text.warptheory.portableshower=一种更世俗的方法来洗净思维
+research.warptheory.portableshower=你意识到,当你穿上你最喜欢的盔甲时,你仍然感到很疯狂.因此,你花了很长时间思考解决这个问题的方法……当你在摆弄你的SPA设施时,你突然灵光一现:“洗澡一时爽,一直洗澡一直爽!”.于是,你制作了这个简单的护身符,它会为你酿造神秘的SPA水,使用天然的精华以及从环境中汲取的一些能量.
 
 # << hunk of something >>
 tc.research_name.warptheory.something=腐化梅
@@ -68,6 +70,12 @@ tc.research_name.warptheory.paper=奥术石蕊试纸
 tc.research_text.warptheory.paper=近乎科学
 research.warptheory.paper=你已经决定, 你需要更精确的东西来衡量你体内负面魔法能量的积累, 而不是统计你周围发生了什么扭曲反应.<BR>通过将世界盐与水之源质注入纸张中, 你制造出一种能精确读取你自己究竟暴露在多高的危险之中的试纸.
 
+# << Oblivion Potion >>
+tc.research_name.warptheory.oblivionpotion=极乐遗忘药水
+tc.research_text.warptheory.oblivionpotion=紧急时开启
+research.warptheory.oblivionpotion.1=知识或许是力量，但有人说无知便是福。若你发现自己陷入了真正的绝境，头脑因扭曲而负担过重，无法恢复，你便设计出了一套终极应急方案：极乐遗忘药水。<BR>饮用此药水后，你身上的扭曲将被彻底清除。然而，这份安宁会带来可怕的代价：你所有研究的知识、所有用神秘视镜扫描过的物品，以及发现的所有要素，都将被遗忘。
+research.warptheory.oblivionpotion.2=这种损失是绝对且不可逆转的。你将被迫从头开始你的求知之路。尽管可能存在更精妙的净化心灵的方法，但这种药水仍然是一种绝望但可靠的最后手段。
+
 # << chat warp effects >>
 chat.warptheory.bats=扑响声回荡在空气中...
 chat.warptheory.blink=你突然迷失了方向...
@@ -86,7 +94,6 @@ chat.warptheory.chests=一阵凉意顺着脊骨爬下...
 chat.warptheory.blood=你嗅到一阵内脏的腥味...
 chat.warptheory.acceleration=好像是很快的东西...
 chat.warptheory.lightning=你的头发根根竖立...
-chat.warptheory.fall=你猛然间觉得晕头转向...
 chat.warptheory.rain=你听到远处隆隆作响...
 chat.warptheory.wither=你感到惶恐而不知所措...
 
@@ -131,6 +138,15 @@ chat.warptheory.pumpkin=你看起来阴森可怖...
 chat.warptheory.biomeSnow=你的吐息在寒冷的空气中凝结...
 chat.warptheory.wanddrain=你的法杖摸起来微微发热...
 chat.warptheory.witherpotion=你感觉非常糟糕...
+
+# << /warptheory command >>
+commands.warptheory.usage=/warptheory <event> [player]
+commands.warptheory.events=语法无效，可用事件为：%s
+commands.warptheory.additional=附加命令：print purge
+commands.warptheory.noeffects=没有激活的扭曲效果！
+commands.warptheory.purged=已清除%s！
+commands.warptheory.notfound=无法找到扭曲事件：%s
+commands.warptheory.triggered=已触发扭曲事件：%s
 
 # << Research stuff >>
 tc.research_category.WT_Category=神秘扭曲学

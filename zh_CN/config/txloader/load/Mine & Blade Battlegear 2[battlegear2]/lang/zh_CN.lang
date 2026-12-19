@@ -21,10 +21,10 @@ flag.design.load=载入
 flag.design.load.sections=载入选择
 
 key.categories.battlegear=战备双持
-key.battleInv=Battle Inventory
-key.drawWeapons=Draw Weapons
-key.openSigilEditor=Open Sigil Editor
-key.special=Special
+key.battleInv=战斗物品栏
+key.drawWeapons=拔出武器
+key.openSigilEditor=打开印记编辑器
+key.special=特殊
 
 item.battlegear2:bow.greg.name=格雷的弓
 item.battlegear2:bow.iron.name=铁弓
@@ -35,7 +35,7 @@ item.battlegear2:heraldric.name=纹章图标
 item.battlegear2:chain.name=铁链
 item.battlegear2:quiver.name=箭袋
 
-item.battlegear2:mb.arrow.name=Arrow
+item.battlegear2:mb.arrow.name=箭
 item.battlegear2:mb.arrow.ender.name=末影箭
 item.battlegear2:mb.arrow.holy.name=圣火箭
 item.battlegear2:mb.arrow.ice.name=寒冰箭
@@ -91,7 +91,7 @@ enchantment.shield.recover=护盾回复
 enchantment.bow.loot=时运之矢
 enchantment.bow.charge=张弦
 
-tile.battlegear2:flagpole.name=Flag Pole
+tile.battlegear2:flagpole.name=旗杆
 tile.battlegear2:flagpole.oak.name=橡木旗杆
 tile.battlegear2:flagpole.spruce.name=云杉旗杆
 tile.battlegear2:flagpole.birch.name=白桦旗杆
@@ -129,7 +129,7 @@ attribute.shield.arrow.count=%s 弓箭
 attribute.shield.arrow.state=显示箭矢：%s（手持时潜行右击以开关）
 attribute.quiver.arrow.empty=已空
 attribute.quiver.arrow.count=弓箭
-attribute.quiver.tooltip.retrieve=Shift + right click to retrieve all arrows.
+attribute.quiver.tooltip.retrieve=Shift+右键点击可取出所有箭
 
 lore.base.arrow.explosive=包裹着爆裂的能量
 lore.base.arrow.holy=帮助你直面黑暗
@@ -164,9 +164,9 @@ death.attack.battlegearExtra.backstab.item=%1$死于%2$s使用%3$s发起的背�
 death.attack.battlegearExtra.mounted=%1$s被%2$s和他的坐骑踩得粉碎.
 death.attack.battlegearExtra.mounted.item=%1$s被骑着坐骑的%2$s用%3$s刺得粉碎.
 
-tool.pen=Pencil
-tool.rectangle=Rectangle
-tool.circle=Ellipse
-tool.flood=Flood
-tool.text=Text
-tool.dropper=Dropper
+tool.pen=鉛筆
+tool.rectangle=矩形
+tool.circle=椭圆
+tool.flood=洪水
+tool.text=文本
+tool.dropper=投掷器

@@ -1,240 +1,240 @@
 # RecipeMaps
-gtnhlanth.recipe.digester=Digester
-gtnhlanth.recipe.disstank=Dissolution Tank
-gtnhlanth.recipe.tc=Target Chamber
-gtnhlanth.recipe.sc=Source Chamber
+gtnhlanth.recipe.digester=煮解池
+gtnhlanth.recipe.disstank=溶解罐
+gtnhlanth.recipe.tc=靶仓
+gtnhlanth.recipe.sc=源仓
 
-gtnhlanth.tt.beaminfo=Use a §bportable scanner §7for info about the input/output of this multiblock
-gtnhlanth.tt.blueprint=Follow the §9Structure§2Lib §7hologram projector to build the main structure.
+gtnhlanth.tt.beaminfo=用§b扫描仪§7右键来获取多方块输入输出信息
+gtnhlanth.tt.blueprint=请参考§9Structure§2Lib§7的全息投影来构建主体结构。
 
-gtnhlanth.tt.hintNumber=Hint block with number %s
+gtnhlanth.tt.hintNumber=提示方块[%s]
 
 # Digester
-gtnhlanth.tt.digester.machinetype=Digester
-gtnhlanth.tt.digester.structure.any_casing=Any tungstensteel casing
-gtnhlanth.tt.digester.structure.air=Interior and top of the structure
-gtnhlanth.tt.disstank.structure.any_casing=Any stainless steel casing
-gtnhlanth.tt.linac.structure.hatch_pos=Any bottom edge casing 3-8 blocks from front
-gtnhlanth.tt.linac.structure.input_hatch_pos=Top center casing 8th block from front
-gtnhlanth.tt.linac.structure.output_hatch_pos=Top center casing 8th block from back
-gtnhlanth.tt.sc.structure.output_pos=Behind controller
-gtnhlanth.tt.synch.structure.antenna_casing=Antenna Casing
-gtnhlanth.tt.synch.structure.energy_pos=Above each antenna casing
-gtnhlanth.tt.synch.structure.input_hatch_pos=Between the energy hatches
-gtnhlanth.tt.synch.structure.output_hatch_pos=Opposite the input hatches
-gtnhlanth.tt.synch.structure.beam_input_pos=Left of controller
-gtnhlanth.tt.synch.structure.beam_output_pos=Right and back of controller
-gtnhlanth.tt.tc.structure.input_bus_pos=2nd top center casing from front (masks) and back (wafers)
+gtnhlanth.tt.digester.machinetype=煮解池
+gtnhlanth.tt.digester.structure.any_casing=任意强化钨钢机械方块
+gtnhlanth.tt.digester.structure.air=结构内部和顶部
+gtnhlanth.tt.disstank.structure.any_casing=任意洁净不锈钢机械方块
+gtnhlanth.tt.linac.structure.hatch_pos=底层边缘，距正面3-8格
+gtnhlanth.tt.linac.structure.input_hatch_pos=顶部从正面起第8格
+gtnhlanth.tt.linac.structure.output_hatch_pos=顶部从背面起第8格
+gtnhlanth.tt.sc.structure.output_pos=控制器后
+gtnhlanth.tt.synch.structure.antenna_casing=天线机械方块
+gtnhlanth.tt.synch.structure.energy_pos=每个天线方块之上
+gtnhlanth.tt.synch.structure.input_hatch_pos=能源仓之间
+gtnhlanth.tt.synch.structure.output_hatch_pos=输入仓对侧
+gtnhlanth.tt.synch.structure.beam_input_pos=控制器左侧
+gtnhlanth.tt.synch.structure.beam_output_pos=控制器右后侧
+gtnhlanth.tt.tc.structure.input_bus_pos=顶面中央，从正面起第二格（掩膜）从背面起第二格（晶圆）
 
 # Dissolution Tank
-gtnhlanth.tt.disstank.machinetype=Dissolution Tank
+gtnhlanth.tt.disstank.machinetype=溶解罐
 
 # Source Chamber
-gtnhlanth.tt.sc.machinetype=Particle Source
-gtnhlanth.tt.sc.input=§cRequires 1 input bus OR 1 input hatch
+gtnhlanth.tt.sc.machinetype=粒子源
+gtnhlanth.tt.sc.input=§c需要1个输入总线或1个输入仓
 
 # Linear Accelerator
-gtnhlanth.tt.linac.machinetype=Particle Accelerator, LINAC
+gtnhlanth.tt.linac.machinetype=粒子加速器，LINAC
 
 # Synchrotron
-gtnhlanth.tt.synch.machinetype=Particle Accelerator
+gtnhlanth.tt.synch.machinetype=粒子加速器
 
 # Target Chamber
-gtnhlanth.tt.tc.machinetype=Collision Chamber
+gtnhlanth.tt.tc.machinetype=对撞靶室
 
 # Beam Coolant
-gtnhlanth.tt.coolant.oxygen=§bLiquid Oxygen§f: 90 K
-gtnhlanth.tt.coolant.nitrogen=§bLiquid Nitrogen§f: 77 K
-gtnhlanth.tt.coolant.coolant=§bCoolant§f: 60 K
-gtnhlanth.tt.coolant.Scoolant=§bSuper Coolant§f: 1 K
+gtnhlanth.tt.coolant.oxygen=§b液氧§f：90K
+gtnhlanth.tt.coolant.nitrogen=§b液氮§f：77K
+gtnhlanth.tt.coolant.coolant=§b冷却液§f：60K
+gtnhlanth.tt.coolant.Scoolant=§b超级冷却液§f：1K
 
 # Beam Hatches
-gtnhlanth.tt.hatch.beaminput=Beam Input Hatch
-gtnhlanth.tt.hatch.beamoutput=Beam Output Hatch
-gtnhlanth.tt.hatch.beamoutputfiltered=Filtered Beam Output Hatch
-gtnhlanth.tt.hatch.focus=Focus Input Bus
+gtnhlanth.tt.hatch.beaminput=束流输入仓
+gtnhlanth.tt.hatch.beamoutput=束流输出仓
+gtnhlanth.tt.hatch.beamoutputfiltered=过滤式束流输出仓
+gtnhlanth.tt.hatch.focus=聚焦输入总线
 
-GT5U.gui.text.shutdown_reason.gtnhlanth.nocoolant=No coolant present in machine!
-GT5U.gui.text.shutdown_reason.gtnhlanth.inscoolant=Insufficient coolant in machine!
-GT5U.gui.text.shutdown_reason.gtnhlanth.noaccel=Particle type can't be accelerated!
-GT5U.gui.text.shutdown_reason.gtnhlanth.low_input_eut=Input EU/t too low to produce photons!
-GT5U.gui.text.shutdown_reason.gtnhlanth.scerror=Math error, broken recipe?
-GT5U.gui.text.shutdown_reason.gtnhlanth.inputinterrupt=Input Beam must not be interrupted or changed!
-GT5U.gui.text.recipe_result.dissolution_ratio=§7Wrong fluid input ratio!
-GT5U.gui.text.recipe_result.gtnhlanth.wrongparticle=Incorrect Particle!
-GT5U.gui.text.recipe_result.gtnhlanth.toolowenergy=Below Required Energy!
-GT5U.gui.text.recipe_result.gtnhlanth.toohighenergy=Above Required Energy!
-GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=Particle absent (rate is 0)!
-GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=Not enough booster fluid supplied!
+GT5U.gui.text.shutdown_reason.gtnhlanth.nocoolant=机器内没有冷却液！
+GT5U.gui.text.shutdown_reason.gtnhlanth.inscoolant=机器内冷却液不足！
+GT5U.gui.text.shutdown_reason.gtnhlanth.noaccel=该类型粒子无法被加速!
+GT5U.gui.text.shutdown_reason.gtnhlanth.low_input_eut=输入EU/t太低了，无法产生光子！
+GT5U.gui.text.shutdown_reason.gtnhlanth.scerror=数学错误，配方损坏？
+GT5U.gui.text.shutdown_reason.gtnhlanth.inputinterrupt=输入束流不得中断或改变！
+GT5U.gui.text.recipe_result.dissolution_ratio=§7流体输入比例错误！
+GT5U.gui.text.recipe_result.gtnhlanth.wrongparticle=不正确的粒子!
+GT5U.gui.text.recipe_result.gtnhlanth.toolowenergy=低于所需能量！
+GT5U.gui.text.recipe_result.gtnhlanth.toohighenergy=超出所需能量！
+GT5U.gui.text.shutdown_reason.gtnhlanth.noparticle=粒子缺失（通量为0）！
+GT5U.gui.text.shutdown_reason.gtnhlanth.boostinterrupt=助推流体供应不足！
 
 # NEI
-value.disstank=Ratio: %s:1
+value.disstank=比例: %s:1
 
-fluid.Antimony Pentafluoride Solution=Antimony Pentafluoride Solution
-fluid.Hafnium Tetrachloride Solution=Hafnium Tetrachloride Solution
-fluid.Zirconium Tetrachloride Solution=Zirconium Tetrachloride Solution
-fluid.Iodine=Iodine
-fluid.Muddy Monazite Rare Earth Solution=Muddy Monazite Rare Earth Solution
-fluid.Diluted Monazite Rare Earth Mud=Diluted Monazite Rare Earth Mud
-fluid.Diluted Monazite Sulfate=Diluted Monazite Sulfate
-fluid.Nitrogenated Monazite Rare Earth Concentrate=Nitrogenated Monazite Rare Earth Concentrate
-fluid.Nitric Monazite Leached Concentrate=Nitric Monazite Leached Concentrate
-fluid.Ammonium Nitrate Solution=Ammonium Nitrate Solution
-fluid.Seaweed Concentrate=Seaweed Concentrate
-fluid.Potassium Permanganate Solution=Potassium Permanganate Solution
-fluid.Seaweed Byproducts=Seaweed Byproducts
-fluid.Nitric-Leached Monazite Mixture=Nitric-Leached Monazite Mixture
-fluid.Muddy Bastnasite Rare Earth Solution=Muddy Bastnasite Rare Earth Solution
-fluid.Sodiumfluorosilicate=Sodiumfluorosilicate
-fluid.Steam-Cracked Bastnasite Mud=Steam-Cracked Bastnasite Mud
-fluid.Conditioned Bastnasite Mud=Conditioned Bastnasite Mud
-fluid.Diluted Bastnasite Mud=Diluted Bastnasite Mud
-fluid.Filtered Bastnasite Mud=Filtered Bastnasite Mud
-fluid.Nitrogenated Bastnasite Rarer Earth Oxides=Nitrogenated Bastnasite Rarer Earth Oxides
-fluid.Bastnasite Rarer Earth Oxide Suspension=Bastnasite Rarer Earth Oxide Suspension
-fluid.Calcium Fluoride=Calcium Fluoride
-fluid.Tetrahydrofuran=Tetrahydrofuran
-"fluid.1,4-Butanediol"="1,4-butanediol"
-"fluid.Acidicised 1,4-Butanediol"="acidicised 1,4-butanediol"
-fluid.Polytetrahydrofuran=Polytetrahydrofuran
-fluid.Tungstophosphoric Acid=Tungstophosphoric Acid
-fluid.Toluene Diisocyanate=Toluene Diisocyanate
-fluid.Dinitrotoluene=Dinitrotoluene
-fluid.Diaminotoluene=Diaminotoluene
-fluid.Toluene Tetramethyl Diisocyanate=Toluene Tetramethyl Diisocyanate
-fluid.Diluted Acetone=Diluted Acetone
+fluid.Antimony Pentafluoride Solution=五氟化锑溶液
+fluid.Hafnium Tetrachloride Solution=四氯化铪溶液
+fluid.Zirconium Tetrachloride Solution=四氯化锆溶液
+fluid.Iodine=熔融碘
+fluid.Muddy Monazite Rare Earth Solution=独居石稀土浊溶液
+fluid.Diluted Monazite Rare Earth Mud=稀释独居石稀土泥浆
+fluid.Diluted Monazite Sulfate=稀释硫酸独居石溶液
+fluid.Nitrogenated Monazite Rare Earth Concentrate=浓缩氮化独居石稀土溶液
+fluid.Nitric Monazite Leached Concentrate=浓缩硝酸独居石浸出溶液
+fluid.Ammonium Nitrate Solution=硝酸铵溶液
+fluid.Seaweed Concentrate=浓缩海藻溶液
+fluid.Potassium Permanganate Solution=高锰酸钾溶液
+fluid.Seaweed Byproducts=海藻副产
+fluid.Nitric-Leached Monazite Mixture=硝酸独居石浸出混合物
+fluid.Muddy Bastnasite Rare Earth Solution=氟碳镧铈稀土浊溶液
+fluid.Sodiumfluorosilicate=氟硅酸钠
+fluid.Steam-Cracked Bastnasite Mud=蒸汽裂化氟碳镧铈泥浆
+fluid.Conditioned Bastnasite Mud=调制氟碳镧铈泥浆
+fluid.Diluted Bastnasite Mud=稀释氟碳镧铈泥浆
+fluid.Filtered Bastnasite Mud=过滤氟碳镧铈泥浆
+fluid.Nitrogenated Bastnasite Rarer Earth Oxides=氮化氟碳镧铈罕土氧化物
+fluid.Bastnasite Rarer Earth Oxide Suspension=氟碳镧铈罕土氧化物悬浊液
+fluid.Calcium Fluoride=氟化钙
+fluid.Tetrahydrofuran=四氢呋喃
+"fluid.1,4-Butanediol"=1,4-丁二醇
+"fluid.Acidicised 1,4-Butanediol"=酸化1,4-丁二醇
+fluid.Polytetrahydrofuran=聚四氢呋喃
+fluid.Tungstophosphoric Acid=磷钨酸
+fluid.Toluene Diisocyanate=甲苯二异氰酸酯
+fluid.Dinitrotoluene=二硝基甲苯
+fluid.Diaminotoluene=二氨基甲苯
+fluid.Toluene Tetramethyl Diisocyanate=PTMEG橡胶粗胚
+fluid.Diluted Acetone=稀释丙酮
 
-tile.casing.shielded_accelerator_glass.name=Shielded Accelerator Glass
-casing.electrode.name=Electrode Casing
-casing.coolant_delivery.name=Coolant Delivery Casing
-casing.antenna_t1.name=Antenna Casing (T1)
-casing.antenna_t2.name=Antenna Casing (T2)
-casing.niobium_cavity.name=Niobium Cavity Machine Casing
-casing.focus_manipulator.name=Focus Manipulator
-casing.focus_holder.name=Focus Holder
-casing.target_receptacle.name=Target Receptacle
-casing.target_holder.name=Target Holder
-casing.shielded_accelerator.name=Shielded Accelerator Casing
+tile.casing.shielded_accelerator_glass.name=覆罩加速器玻璃
+casing.electrode.name=电极机械方块
+casing.coolant_delivery.name=冷却剂转运机械方块
+casing.antenna_t1.name=天线外壳（T1）
+casing.antenna_t2.name=天线外壳（T2）
+casing.niobium_cavity.name=铌质腔体机械方块
+casing.focus_manipulator.name=焦点调节器
+casing.focus_holder.name=焦点物品支架
+casing.target_receptacle.name=靶仓插槽
+casing.target_holder.name=靶点物品支架
+casing.shielded_accelerator.name=覆罩加速器外壳
 
-item.capillary_exchange.name=Capillary Exchange
-item.mm_lattice.name=Mu-Metal Lattice
-item.iron_quartz_plate.name=Iron Quartz Plate
-item.mask_substrate.name=Mask Substrate
-item.etched_mask1.name=Etched Mask
-item.substrate_precursor.name=Substrate Precursor
-item.masked_mask_substrate.name=Processed Mask Substrate
-
-
-beamline.info=Machine Information
-beamline.info.hdr=§lMachine Information: §r
-
-beamline.in_pre=Multiblock Beam Line Input
-beamline.in_pre.hdr=§lMultiblock Beam Line Input: §r
-beamline.particle=Particle
-beamline.particle.fmt=Particle: §6%s (%s)§r
-beamline.nei.energy_range=Energy: %s-%s eV
-beamline.energy.eV.fmt=Energy: §4%s§r eV
-beamline.energy.keV.fmt=Energy: §4%s§r keV
-beamline.nei.focus=Focus: %s
-beamline.nei.minimum_focus=Focus: >=%s
-beamline.focus.fmt=Focus: §9%s§r
-beamline.nei.amount=Amount: %s
-beamline.amount.fmt=Amount: §d%s§r
-beamline.nei.rate=Rate: %s
-beamline.nei.material_energy=Max Material Energy: %s keV
-beamline.nei.particle_energy=Max Particle Energy: %s keV
-beamline.nei.energy_ratio=Energy Ratio: %s
-beamline.temperature=Temperature
-beamline.temperature.fmt=Temperature: §4%s§r K
-beamline.coolusage=Coolant Usage
-beamline.coolusage.fmt=Coolant Usage: §b%s§r/s
-
-beamline.out_pre=Multiblock Beam Line Output
-beamline.out_pre.hdr=§lMultiblock Beam Line Output: §r
-
-gt.blockmachines.beamline_pipe.name=Beam Pipe
-
-beamline.pipe.desc.0=Transport for particles
-beamline.pipe.desc.1=Beams cannot cross or bend
+item.capillary_exchange.name=毛细管热交换器
+item.mm_lattice.name=μ合金格栅
+item.iron_quartz_plate.name=铁石英板
+item.mask_substrate.name=掩膜基板
+item.etched_mask1.name=刻蚀掩膜
+item.substrate_precursor.name=基板前驱体
+item.masked_mask_substrate.name=处理过的掩膜基板
 
 
-tile.recipe.tc=Target Chamber
-tile.recipe.sc=Source Chamber
+beamline.info=机器信息
+beamline.info.hdr=§l机器信息：§r
 
-item.particle.name=Particle
-particle.name.fmt=%s (%s)
-particle.photon=Photon
-particle.zboson=Z Boson
-particle.wboson=W Boson
-particle.glueball=Glueball
-particle.higgs=Higgs Boson
-particle.graviton=Graviton
-particle.electron=Electron
-particle.muon=Muon
-particle.tau=Tau
-particle.electron_neutrino=Electron Neutrino
-particle.muon_neutrino=Muon Neutrino
-particle.tau_neutrino=Tau Neutrino
-particle.proton=Proton
-particle.neutron=Neutron
-particle.lambda=Lambda
-particle.omega=Omega
-particle.eta=Eta
-particle.jpsi=J/Psi
-particle.upsilon=Upsilon
-particle.pion=Pion
-particle.alpha=Alpha
+beamline.in_pre=多方块束流输入
+beamline.in_pre.hdr=§l多方块束流输入：§r
+beamline.particle=粒子
+beamline.particle.fmt=离子：§6%s (%s)§r
+beamline.nei.energy_range=能量：%s-%s eV
+beamline.energy.eV.fmt=能量：§4%s§r eV
+beamline.energy.keV.fmt=能量：§4%s§r keV
+beamline.nei.focus=聚焦：%s
+beamline.nei.minimum_focus=聚焦：>=%s
+beamline.focus.fmt=聚焦：§9%s§r
+beamline.nei.amount=数量：%s
+beamline.amount.fmt=总量：§d%s§r
+beamline.nei.rate=通量：%s
+beamline.nei.material_energy=最大材料能量：%s keV
+beamline.nei.particle_energy=最大粒子能量：%s keV
+beamline.nei.energy_ratio=能量效率：%s
+beamline.temperature=温度
+beamline.temperature.fmt=温度：§4%s§r K
+beamline.coolusage=冷却剂使用量
+beamline.coolusage.fmt=冷却剂使用量：§b%s§r kL/s
 
-beamcrafting.energy_A=min Energy 1
-beamcrafting.energy_B=min Energy 2
-beamcrafting.nei.amount_A=Amount 1: %s
-beamcrafting.nei.amount_B=Amount 2: %s
+beamline.out_pre=多方块束流输出
+beamline.out_pre.hdr=§l多方块束流输出：§r
 
-tooltip.gtnhlanth.particle.rest_mass=Rest Mass: %f MeV
-tooltip.gtnhlanth.particle.charge=Charge: %s e
-tooltip.gtnhlanth.photomask.desc_spectrum=Suitable for the %s segment of the electromagnetic spectrum and lower
-tooltip.gtnhlanth.photomask.max_uses=Max Uses: %d
+gt.blockmachines.beamline_pipe.name=束流管
+
+beamline.pipe.desc.0=粒子传输管道
+beamline.pipe.desc.1=束流不可交叉或转弯
+
+
+tile.recipe.tc=靶仓
+tile.recipe.sc=源仓
+
+item.particle.name=粒子
+particle.name.fmt=%s（%s）
+particle.photon=光子
+particle.zboson=Z玻色子
+particle.wboson=W玻色子
+particle.glueball=胶球
+particle.higgs=希格斯玻色子
+particle.graviton=引力子
+particle.electron=电子
+particle.muon=μ子
+particle.tau=τ子
+particle.electron_neutrino=电子中微子
+particle.muon_neutrino=μ子中微子
+particle.tau_neutrino=τ子中微子
+particle.proton=质子
+particle.neutron=中子
+particle.lambda=lambda
+particle.omega=Ω粒子
+particle.eta=η介子
+particle.jpsi=J/ψ介子
+particle.upsilon=Y粒子
+particle.pion=π介子
+particle.alpha=α粒子
+
+beamcrafting.energy_A=最小能量 1
+beamcrafting.energy_B=最小能量 2
+beamcrafting.nei.amount_A=数量1：%s
+beamcrafting.nei.amount_B=数量2：%s
+
+tooltip.gtnhlanth.particle.rest_mass=静止质量：%f MeV
+tooltip.gtnhlanth.particle.charge=电荷：%s e
+tooltip.gtnhlanth.photomask.desc_spectrum=适用于电磁波谱的%s段及更低频段
+tooltip.gtnhlanth.photomask.max_uses=最大使用次数：%d
 
 # Multiblocks
-gt.blockmachines.digester.name=Digester
-gt.blockmachines.dissolution_tank.name=Dissolution Tank
-gt.blockmachines.linear_accelerator.name=Linear Accelerator
-gt.blockmachines.source_chamber.name=Source Chamber
-gt.blockmachines.synchrotron.name=Synchrotron
-gt.blockmachines.target_chamber.name=Target Chamber
+gt.blockmachines.digester.name=煮解池
+gt.blockmachines.dissolution_tank.name=溶解罐
+gt.blockmachines.linear_accelerator.name=线性加速器
+gt.blockmachines.source_chamber.name=束流源室
+gt.blockmachines.synchrotron.name=同步加速器
+gt.blockmachines.target_chamber.name=束流靶室
 
 # Photolithographic Masks
-item.photomask.acc.name=Mask (Advanced Crystal Chip)
-item.photomask.asoc.name=Mask (Advanced SoC)
-item.photomask.blank1.name=Mask (T1 Blank)
-item.photomask.blank2.name=Mask (T2 Blank)
-item.photomask.blank3.name=Mask (T3 Blank)
-item.photomask.cblank.name=Mask (Crystal)
-item.photomask.ccpu.name=Mask (Crystal Central Processing Unit)
-item.photomask.cpu.name=Mask (Central Processing Unit)
-item.photomask.csoc.name=Mask (Crystal SoC)
-item.photomask.elc.name=Mask (Engraved Lapotron Chip)
-item.photomask.fpic.name=Mask (FPIC)
-item.photomask.hpic.name=Mask (High Power IC)
-item.photomask.ilc.name=Mask (Logic IC)
-item.photomask.lcc.name=Mask (Living Crystal Chip)
-item.photomask.lpic.name=Mask (Low Power IC)
-item.photomask.nand.name=Mask (NAND)
-item.photomask.ncpu.name=Mask (NanoCPU)
-item.photomask.nor.name=Mask (NOR)
-item.photomask.npic.name=Mask (Nano Power IC)
-item.photomask.pic.name=Mask (Power IC)
-item.photomask.ppic.name=Mask (PPIC)
-item.photomask.prcpu.name=Mask (Prepared Central Processing Unit)
-item.photomask.prhpic.name=Mask (Prepared High Power IC)
-item.photomask.prncpu.name=Mask (Prepared NanoCPU)
-item.photomask.prnpic.name=Mask (Prepared Nano Power IC)
-item.photomask.prpic.name=Mask (Prepared Power IC)
-item.photomask.prqpic.name=Mask (Prepared Quantum Power IC)
-item.photomask.qbit.name=Mask (QBit)
-item.photomask.qpic.name=Mask (QPIC)
-item.photomask.ram.name=Mask (Random Access Memory)
-item.photomask.soc.name=Mask (SoC)
-item.photomask.ssoc.name=Mask (Simple SoC)
-item.photomask.uhpic.name=Mask (Ultra High Power IC)
-item.photomask.ulpic.name=Mask (Ultra Low Power IC)
+item.photomask.acc.name=掩膜（先进晶体芯片）
+item.photomask.asoc.name=掩膜（ASoC）
+item.photomask.blank1.name=空白掩膜（T1）
+item.photomask.blank2.name=空白掩膜（T2）
+item.photomask.blank3.name=空白掩膜（T3）
+item.photomask.cblank.name=掩膜（晶体）
+item.photomask.ccpu.name=掩膜（晶体CPU）
+item.photomask.cpu.name=掩膜（CPU）
+item.photomask.csoc.name=掩膜（晶体SoC）
+item.photomask.elc.name=掩膜（刻蚀兰波顿芯片）
+item.photomask.fpic.name=掩膜（飞米功率IC）
+item.photomask.hpic.name=掩膜（高功率IC）
+item.photomask.ilc.name=掩膜（逻辑IC）
+item.photomask.lcc.name=掩膜（活性晶体芯片）
+item.photomask.lpic.name=掩膜（低功率IC）
+item.photomask.nand.name=掩膜（NAND）
+item.photomask.ncpu.name=掩膜（纳米CPU）
+item.photomask.nor.name=掩膜（NOR）
+item.photomask.npic.name=掩膜（纳米功率IC）
+item.photomask.pic.name=掩膜（功率IC）
+item.photomask.ppic.name=掩膜（皮米功率IC）
+item.photomask.prcpu.name=掩膜（预备CPU）
+item.photomask.prhpic.name=掩膜（预备高功率IC）
+item.photomask.prncpu.name=掩膜（预备纳米CPU）
+item.photomask.prnpic.name=掩膜（预备纳米功率IC）
+item.photomask.prpic.name=掩膜（预备功率IC）
+item.photomask.prqpic.name=掩膜（预备量子功率IC）
+item.photomask.qbit.name=掩膜（QBit）
+item.photomask.qpic.name=掩膜（量子功率IC）
+item.photomask.ram.name=掩膜（RAM）
+item.photomask.soc.name=掩膜（SoC）
+item.photomask.ssoc.name=掩膜（简单的SoC）
+item.photomask.uhpic.name=掩膜（超高功率IC）
+item.photomask.ulpic.name=掩膜（超低功率IC）

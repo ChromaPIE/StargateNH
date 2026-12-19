@@ -1,11 +1,11 @@
 tile.baconStone.name=培根石
 tile.obsidianEnd.name=黑曜石
 tile.obsidianStairs.name=黑曜石楼梯
-tile.obsidianSpecial.name=Obsidian
+tile.obsidianSpecial.name=Glowing Obsidian
 tile.obsidianSpecial.smooth.name=平滑黑曜石
 tile.obsidianSpecial.chiseled.name=錾制黑曜石
 tile.obsidianSpecial.pillar.name=黑曜石柱
-tile.obsidianSpecialGlowing.name=Glowing Obsidian
+tile.obsidianSpecialGlowing.name=发光黑曜石
 tile.obsidianSpecialGlowing.smooth.name=平滑发光黑曜石
 tile.obsidianSpecialGlowing.chiseled.name=錾制发光黑曜石
 tile.obsidianSpecialGlowing.pillar.name=发光黑曜石柱
@@ -88,7 +88,7 @@ tile.brewingStand.name=强化酿造台
 tile.templeEndPortal.name=末地传送门
 tile.laserBeam.name=激光束
 
-tile.crossedDecoration.name=Crossed Decoration
+tile.crossedDecoration.name=十字交叉装饰
 
 item.essence.name=精华
 item.essence.dragon.name=龙之精华
@@ -386,5 +386,5 @@ baconizer.bacon=培根
 fluid.enderGoo=末影粘浆
 
 # Baubles (Expanded) Compat
-baubletype.belt=Equippable in the §aBelt§7 slot
-slot.charm_pouch=§aCharm Pouch§7
+baubletype.belt=可装备在§a腰带§7栏
+slot.charm_pouch=§a护符袋§7

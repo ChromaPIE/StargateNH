@@ -1,3 +1,3 @@
-cos.key.openCosArmorInventory=OpenCosmeticArmorInventory
-cos.gui.buttonCos=CosmeticArmor
-cos.gui.buttonNormal=Normal
+cos.key.openCosArmorInventory=打开时装盔甲装备槽
+cos.gui.buttonCos=时装盔甲
+cos.gui.buttonNormal=普通

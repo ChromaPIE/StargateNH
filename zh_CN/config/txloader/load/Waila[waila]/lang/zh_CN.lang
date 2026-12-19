@@ -20,7 +20,7 @@ choice.toggledmaintained=切换/保持显示信息
 choice.showliquids=流体
 choice.shifttoggledblock=潜行切换方块信息
 choice.shifttoggledents=潜行切换实体信息
-choice.showicon=Show/Hide Icon
+choice.showicon=显示/隐藏图标
 screen.button.configureaspect=自定义外观...
 
 enchant.title.name=附魔名称
@@ -31,7 +31,7 @@ enchant.label.enchantability=附魔能力
 
 waila.keybind.wailaconfig=[Waila]配置屏幕
 waila.keybind.wailadisplay=[Waila]显示/隐藏
-waila.keybind.showadvanced=[Waila] Expand Tooltip
+waila.keybind.showadvanced=[Waila] 展开Tooltip
 waila.keybind.liquid=[Waila]显示流体
 waila.keybind.recipe=[Waila]显示合成
 waila.keybind.usage=[Waila]显示可参与合成
@@ -40,7 +40,7 @@ waila.keybind.testing=[Waila]测试中
 client.msg.norecipe=未发现合成表.
 client.msg.nousage=未发现可参与合成.
 
-hud.msg.holdkeymoreinfo=Hold %s for more info
+hud.msg.holdkeymoreinfo=按住%s查看详情
 
 hud.msg.empty=<空>
 hud.msg.output=输出
@@ -98,7 +98,7 @@ hud.msg.record=记录
 hud.msg.offers=提供
 hud.msg.demands=需求
 
-hud.msg.tcnodetotalsize=Total Size
+hud.msg.tcnodetotalsize=总大小
 
 option.appeng.monitorcontent=显示内容
 option.bb.content=桶中容有
@@ -114,7 +114,7 @@ option.ic2.consump=显示消耗
 option.ic2.tradeomat=显示贸易机需求
 option.thaumcraft.storedvis=已存储魔力
 option.thermalexpansion.energyhandler=显示RF储存
-option.thermalexpansion.rfenergybar=Use Progress Bar for RF
+option.thermalexpansion.rfenergybar=使用进度条显示RF
 option.thermalexpansion.energycell=显示能量单元输入输出
 option.thermalexpansion.fluidtype=显示流体类型
 option.thermalexpansion.fluidamount=显示流体模式
@@ -153,7 +153,7 @@ option.stevescarts.shifttoggle=潜行触发
 option.general.showents=显示实体
 option.general.showhp=显示实体生命值
 option.general.showcrop=显示作物生长状态
-option.general.showentityicon=Show entity icon
+option.general.showentityicon=显示实体图标
 option.thaumcraft.aspects=显示要素
 
 nei.options.keys.showenchant=显示附魔值

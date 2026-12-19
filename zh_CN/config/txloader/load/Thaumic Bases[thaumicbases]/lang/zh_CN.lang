@@ -46,9 +46,9 @@ tile.spike.name=钉
 tile.spikeiron.name=铁钉
 tile.spikethaumic.name=神秘钉
 tile.spikevoid.name=虚空钉
-tile.spikeiron_bloody.name=Bloodstained Iron Spikes
-tile.spikethaumic_bloody.name=Bloodstained Thaumic Spikes
-tile.spikevoid_bloody.name=Bloodstained Void Spikes
+tile.spikeiron_bloody.name=血腥铁钉
+tile.spikethaumic_bloody.name=血腥神秘钉
+tile.spikevoid_bloody.name=血腥虚空钉
 tile.goldenOakSapling.name=黄金橡树树苗
 tile.goldenOakLeaves.name=黄金橡树树叶
 tile.cryingObsidian.name=尖叫黑曜石
@@ -429,7 +429,7 @@ tc.research_text.TB.Overchanter=挑战极限
 tb.rec.overchanter.page.0=神秘使通常会向普通物品注入魔法力量来改进它们.这个过程被称为附魔.神秘使也找到了一个方法用注魔祭坛办到同样的事情.然而,给物品注入魔力总是有极限的...但是你成功将这个极限变得了更极限了一些.你成功创造了这个超吟附魔台.它能够将附魔等级上限提升一级.不仅仅是是将物品的附魔向理想状态提升一级,它甚至可以超过极限,使得时运IV或者锋利VI这种附魔得以实现.
 tb.rec.overchanter.page.1=这个设备会提升物品上的第一个附魔.这个顺序和物品中附魔描述的顺序相同.之前的强化后的附魔将会被忽略——这个设备还没有制作出锋利VII那样强力的能力.它并没有考虑这个附魔本身的特性,因此例如精准采集II这样的附魔是会出现的,虽然这并没有什么卵用.如果想给物品注入魔力只需要把它放进超吟附魔台中唯一的栏位然后用法杖点击附魔台2次.然后附魔台会从附近吸收总共32点的Praecantatio源质.这个附魔台也需要有一个玩家在附近,由于这个附魔过程中会从玩家身上抽取30级经验!
 tb.rec.overchanter.page.2=超吟附魔台可以在任何时候停止它的工作,但是吸收的经验与源质就会被浪费掉了.附魔台会在8格范围内吸收Praecantatio源质,范围之内的源质之镜也能很好的工作.附魔台会忽略等级没有达到30级的玩家,因此即便是多人的等级和超过30附魔台也不会工作.任何物品只要具有附魔就可以使用超吟附魔台,但是没有附魔的物品放上去并不会产生什么卵用.
-tb.rec.overchanter.page.3=You can also automate the Overchanter with redstone, hoppers, and an XP container from the mods Automagy and EnderIO. Redstone input to the table will start overchanting, and overchanted items can be inserted and non-overchanted items extracted via hopper. It will only be able to extract fully overchanted items, so there is no need to lock hoppers! XP can be sourced from Automagy XP jars (first priority) or EnderIO XP obelisks (second priority) within a 17x17x17 cube centered on the table, prioritizing closer sources. If XP is left over, it will consume the rest from nearby players.
+tb.rec.overchanter.page.3=你还可以通过红石、漏斗以及来自模组Automagy和EnderIO的经验容器来自动化超吟附魔台。向附魔台输入红石信号即可开始过度附魔，已过度附魔的物品可通过漏斗输入，未过度附魔的物品可输出。它只会提取完全过度附魔的物品，因此无需锁定漏斗！经验可以来自以附魔台为中心的17x17x17立方体范围内的Automagy 经验罐（优先）或EnderIO 经验方尖碑（次优先），较近的源优先。如果经验还不够，它会消耗附近玩家身上的剩余经验。
 
 tc.research_name.TB.EntityDec=实体解构器
 tc.research_text.TB.EntityDec=活生生的知识
@@ -438,7 +438,7 @@ tb.rec.eDec.page.0=有时候神秘使会需要更多的知识来继续他的研�
 tc.research_name.TB.GoldenOak=神秘树木学
 tc.research_text.TB.GoldenOak=咬树皮的知识
 tb.rec.goldenOak.page.0=不仅仅是芦苇和花能够被魔力加工成新的东西!树木也具有这种潜能!然而它们自身已经足够强壮,因此它们会抵抗简单的魔力注入.但是注魔应该可以完成这个工作!你已经成功创造出了这种黄金橡树.这种树能够像普通橡树一样生长,它也会掉落苹果,但是这些苹果会变成金色!然而,它并不能得到带有魔法的金苹果.由于在注魔中使用了Greed要素,因此它想成为唯一一个吸收阳光和雨水的生物,这导致了它掉落树苗的概率大大下降了.由于某种魔法反常现象,(读作:这是GTNH特有的事)用剪刀破坏树叶只会掉落苹果.
-tb.rec.goldenOak.page.1=Infused with the essentia of Greed, this tree clings to life selfishly. It drops fewer saplings than normal, hoarding sunlight and water for itself. Due to a magical anomaly (note: this is unique to GT:NH), its leaves will not yield themselves when sheared. Using a tool enchanted with Silk Touch allows you to collect the leaves normally, but you’ll forfeit the chance to harvest Golden Apples.
+tb.rec.goldenOak.page.1=这棵树被贪婪源质所浸染，自私地紧抓着生命不放。它掉落的树苗比普通树木少，将阳光和水分都据为己有。由于魔法异常（注：这是GTNH独有的特性），它的树叶在被剪刀采集时不会正常掉落。使用带有精准采集附魔的工具可以正常收集树叶，但你会失去收获金苹果的机会。
 
 tc.research_name.TB.NodeMan=节点调节器
 tc.research_text.TB.NodeMan=完全掌控!
@@ -752,4 +752,4 @@ tb.rec.bracelet.primal.page.0=使用始源杖芯的知识你制作出了一个�
 
 #Chat notifications
 tb.txt.linkStarted=连接开始
-tb.txt.linkEstablished=Link Established
+tb.txt.linkEstablished=连接已建立

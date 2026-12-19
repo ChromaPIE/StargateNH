@@ -1,4 +1,4 @@
-backhandconfig.title=Backhand Client Configs
-backhandconfig.offhandRest=Render empty offhand at rest
-backhandconfig.creativeOffhand=Creative offhand slot
-backhand.swap_offhand=Swap Offhand
+backhandconfig.title=Backhand客户端配置
+backhandconfig.offhandRest=渲染静止的空副手
+backhandconfig.creativeOffhand=创造模式副手栏
+backhand.swap_offhand=交换副手物品

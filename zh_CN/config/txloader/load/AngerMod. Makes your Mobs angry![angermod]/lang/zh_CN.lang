@@ -1,13 +1,13 @@
-angermod.commands.angerprotection.usage=/angerprotection <player> give/remove
-angermod.commands.angerprotection.disabled=Spawn protection is not enabled.
-angermod.commands.angerprotection.wrong_action=Unknown action: Must specify either "give" or "remove"
-angermod.commands.angerprotection.given=Protection granted to %s player(s)
-angermod.commands.angerprotection.removed=Protection removed from %s player(s)
+angermod.commands.angerprotection.usage=/angerprotection <玩家> give/remove
+angermod.commands.angerprotection.disabled=未启用出生点保护。
+angermod.commands.angerprotection.wrong_action=未知操作：必须指定为“give”或“remove”
+angermod.commands.angerprotection.given=已为%s名玩家提供保护
+angermod.commands.angerprotection.removed=已移除%s名玩家的保护
 
-angermod.config.friendly-animal-revenge=Friendly Animal Revenge
-angermod.config.kamikaze=Kamikaze
-angermod.config.block-break-anger=Block-break Anger
-angermod.config.spawn-protection=Player Spawn Protection
+angermod.config.friendly-animal-revenge=友好生物复仇
+angermod.config.kamikaze=神风
+angermod.config.block-break-anger=被破坏方块激怒
+angermod.config.spawn-protection=玩家出生点保护
 
-yamcore.char.protection.give=A magic bubble of protection appears...
-yamcore.char.protection.remove=Your magic bubble of protection fades...
+yamcore.char.protection.give=一道魔法护盾出现……
+yamcore.char.protection.remove=你的魔法护盾消失了……

@@ -8,16 +8,16 @@ tc.aspect.superbia=傲慢,自大,轻蔑
 tc.aspect.desidia=怠惰,懒散,拖延
 tc.aspect.luxuria=欲望,欲念,无度
 
-tc.aspect.help.infernus=the fires of hell
-tc.aspect.help.ira=unchecked fury
-tc.aspect.help.gula=insatiable hunger
-tc.aspect.help.invidia=jealous hearts
-tc.aspect.help.superbia=arrogant pride
-tc.aspect.help.desidia=idle neglect
-tc.aspect.help.luxuria=tempting desires
+tc.aspect.help.infernus=地狱之火
+tc.aspect.help.ira=失控的狂怒
+tc.aspect.help.gula=永不满足的饥饿
+tc.aspect.help.invidia=嫉妒之心
+tc.aspect.help.superbia=傲慢自负
+tc.aspect.help.desidia=闲置忽视
+tc.aspect.help.luxuria=诱人欲望
 #
 # Items
-item.NetherShard.name=Shard
+item.NetherShard.name=碎片
 item.NetherShard.wrath.name=暴怒碎片
 item.NetherShard.envy.name=妒忌碎片
 item.NetherShard.gluttony.name=饕餮碎片
@@ -35,7 +35,7 @@ item.MorphPickaxe.name=避役镐
 item.MorphSword.name=避役剑
 item.MorphShovel.name=避役锹
 item.MorphAxe.name=避役斧
-item.FMResource.name=Resource
+item.FMResource.name=资源
 item.FMResource.0.name=绿宝石碎片
 item.FMResource.1.name=暗影墨水
 item.FMResource.2.name=魔力钢粒
@@ -59,6 +59,7 @@ item.RingNutrition.name=滋养指环
 item.TaintFruit.name=腐化果实
 item.TaintCoal.name=腐化木炭
 item.Sword_Dragonslayer.name=屠龙者之剑
+item.consumption_cincture.name=饕餮腰带
 #
 # Wand components
 item.Wand.tainted.rod=腐化
@@ -77,7 +78,7 @@ item.Wand.vinteum.cap=温特姆杖端
 item.Wand.manasteel.cap=魔力钢缠绕杖端
 item.Wand.elementium.cap=元素钢亲吻杖端
 item.Wand.terrasteel.cap=泰拉钢杖端
-item.WandCores.name=Wand Core
+item.WandCores.name=法杖核心
 item.WandCores.tainted.name=腐化杖柄
 item.WandCores.infernal.name=炼狱杖柄
 item.WandCores.soul.name=异域杖柄
@@ -92,8 +93,8 @@ item.WandCores.witchwood_staff.name=巫魂木杖芯
 item.WandCores.dreamwood.name=梦之木杖柄
 item.WandCores.dreamwood_inert.name=休眠梦之木杖柄
 item.WandCores.dreamwood_staff.name=梦之木杖芯
-item.WandCores.equivalent.name=§kAlchemical§r Rod
-item.WandCaps.name=Wand Cap
+item.WandCores.equivalent.name=§k炼金§r杖柄
+item.WandCaps.name=杖端
 item.WandCaps.alchemical.name=炼金杖端
 item.WandCaps.vinteum.name=温特姆杖端
 item.WandCaps.soul.name=末影杖端
@@ -171,7 +172,7 @@ forbidden.research_page.NETHERSHARDS.1=诡异的能量流打着漩儿贯穿着�
 forbidden.research_page.NETHERSHARDS.2=这些水晶内充斥着世间诸罪,对那些更肆无忌惮的神秘使来说用途广泛.<BR>目前有7种记录在案的下界碎片,分别与不同的"死罪"相谐。<BR><BR><IMG>forbidden:textures/misc/research.png:0:0:111:16:1</IMG><BR>
 forbidden.research_page.NETHERSHARDS.2b=这些水晶内充斥着世间诸罪,对那些更加百无禁忌的神秘使来说用途广泛.<BR>目前有6种记录在案的下界碎片,分别与不同的"死罪"相谐。<BR><BR><IMG>forbidden:textures/misc/research.png:0:16:95:16:1</IMG><BR>
 forbidden.research_page.NETHERSHARDS.3=暴怒碎片凝结了各种暴力行径.逞凶滥武越肆无忌惮之地越可能出现暴怒碎片.<BR><BR>怠倦碎片会在人们妄想毫不付出,仅仅靠假手他人或投机倒把就能收集到资源的时候凝固成形.<BR><BR>妒忌碎片会被那些觊觎者从拥有它们的人手里夺走.<BR><BR>傲慢碎片会在那些真正强大的生物颜面扫地时具现.<BR><BR>随着时间的推移还将会冒出更多的共鸣事件!
-forbidden.research_page.NETHERSHARDS.3b=Wrath Shards crystallize around acts of violence. The more excessive the physical force used, the more likely it is for a Wrath Shard to appear.<BR><BR>Sloth Shards congeal when proxies and accidents are used to collect resources without effort.<BR><BR>Envy Shards are taken from those who have them by those that covet them.<BR><BR>Pride Shards materialize when a creature of truly great power is cut down to size.<BR><BR>Gluttony Shards crystallize when someone feasts.<BR><BR>Greed Shards appear when enchantment is used to turn a profit.
+forbidden.research_page.NETHERSHARDS.3b=愤怒碎片会在暴力行为周围结晶。使用的物理力量越过度，愤怒碎片出现的可能性就越大。<BR><BR>懒惰碎片会在利用替身和意外事件不劳而获地收集资源时凝结。<BR><BR>嫉妒碎片会被觊觎者从拥有者身上夺取。<BR><BR>骄傲碎片会在真正强大的生物被削弱时具象化。<BR><BR>暴食碎片会在有人大快朵颐时结晶。<BR><BR>贪婪碎片会在利用附魔牟利时出现。
 #
 forbidden.research_name.SKULLAXE=啄颅斧
 forbidden.research_text.SKULLAXE=砍掉他们的脑袋!
@@ -388,6 +389,10 @@ forbidden.research_page.TAINTHISTLE.1=在你的指尖拥有无尽的魔法时,�
 forbidden.research_name.SUBCOLLAR=苦痛项圈
 forbidden.research_text.SUBCOLLAR=痛苦与魔法
 forbidden.research_page.SUBCOLLAR.1=有时,人类只是想受到伤害.尤其是在有好处的时候...<BR><BR>苦痛项圈拥有作为一个魔力储存护身符的所有能力,但它会在你受到伤害时产生一定量Vis.你受到的伤害越多,产生的Vis就越多.
+#
+forbidden.research_name.CONSUMPTIONCINCTURE=饕餮腰带
+forbidden.research_text.CONSUMPTIONCINCTURE=节食，是弱者才会做的事
+forbidden.research_page.CONSUMPTIONCINCTURE.1=最近，你总觉得腰带有点紧。你试着换了几条更大的，可它们准是哪里出了问题，怎么每条洗过之后都像是缩水了？一天夜里，你正吃着宵夜，忽然灵光一闪：何不做一条能让自己放开胃口的腰带？<BR><BR>戴上饕餮腰带，你就能一口吞下食物，转眼喝完饮料和药水。更妙的是，哪怕你的胃已经抗议道一口也塞不下了，你居然总能腾出地方再吃点。<BR><BR>多吃一小份甜点，能有什么坏处呢？
 #
 # Lexicon
 forbidden.lexicon.euclidaisy=天域菊

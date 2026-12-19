@@ -183,5 +183,5 @@ gui.door_factory.edit_door=修改门
 gui.block_mixer.simple_rendering=简单渲染
 gui.block_mixer.simple_rendering_tooltip=世界内的方块需要区块更新才能起效.
 
-gui.block_mixer.title=Block Mixer
-gui.door_factory.title=Door Factory
+gui.block_mixer.title=方块混合器
+gui.door_factory.title=制门工厂

@@ -34,6 +34,7 @@ container.cookingforblockheads:cookingoven=烤箱
 container.cookingforblockheads:fridge=冰箱
 container.cookingforblockheads:counter=橱柜
 container.cookingforblockheads:cabinet=储藏柜
+container.cookingforblockheads:toolrack=工具架
 
 itemGroup.cookingforblockheads=懒人厨房
 

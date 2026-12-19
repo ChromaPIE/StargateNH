@@ -1,27 +1,115 @@
-name: Entrypoint for daily workflows
+name: StargateNH daily translation pack
 
 on:
   schedule:
-    - cron: "20 1 * * *" # 1:20am UTC every day, before modpack daily builds
+    - cron: '20 1 * * *'
   workflow_dispatch:
+    inputs:
+      sync_sources:
+        description: '将 master 中已确认的英文同步到 ParaTranz'
+        type: boolean
+        default: false
+
+concurrency:
+  group: stargatenh-translation-pack
+  cancel-in-progress: false
+
+permissions:
+  contents: read
 
 jobs:
-  save-daily-modpack-history:
-    uses: ./.github/workflows/save-daily-modpack-history.yml
-  conditional-sync-to-paratranz:
-    needs: save-daily-modpack-history
-    uses: ./.github/workflows/conditional-sync-to-paratranz.yml
-    with:
-      target_lang: zh_CN
-    secrets: inherit
-  sync-gt-lang-to-paratranz-all-langs:
-    needs: save-daily-modpack-history
-    if: needs.save-daily-modpack-history.outputs.gt_lang_changed == 'true'
-    uses: ./.github/workflows/sync-gt-lang-to-paratranz-all-langs.yml
-    secrets: inherit
-  publish-daily-lang-pack:
-    needs: conditional-sync-to-paratranz
-    uses: ./.github/workflows/publish-daily-lang-pack.yml
-    with:
-      target_lang: zh_CN
-    secrets: inherit
+  compare-upstream:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: GTNewHorizons/GTNH-Translations
+          ref: master
+          path: .upstream
+          sparse-checkout: daily-history
+          persist-credentials: false
+      - name: Compare upstream English
+        id: compare
+        shell: bash
+        run: |
+          set +e
+          git diff --no-index --name-status -- daily-history .upstream/daily-history > "$RUNNER_TEMP/upstream-english-changes.txt"
+          status=$?
+          set -e
+          case "$status" in
+            0) echo '英文快照与上游一致。' >> "$GITHUB_STEP_SUMMARY" ;;
+            1)
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              echo "上游英文文件有变动，请下载本次快照确认后更新 daily-history。" >> "$GITHUB_STEP_SUMMARY"
+              git -C .upstream rev-parse HEAD > "$RUNNER_TEMP/upstream-commit.txt"
+              ;;
+            *) exit "$status" ;;
+          esac
+      - name: Upload upstream snapshot for review
+        if: steps.compare.outputs.changed == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: upstream-english-review
+          path: |
+            .upstream/daily-history/
+            ${{ runner.temp }}/upstream-english-changes.txt
+            ${{ runner.temp }}/upstream-commit.txt
+          include-hidden-files: true
+
+  publish:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    env:
+      PYTHONPATH: src
+      TARGET_LANG: zh_CN
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/ensure-dependencies
+      - name: Sync approved English and export Chinese
+        env:
+          PARATRANZ_TOKEN: ${{ secrets.PARATRANZ_TOKEN }}
+          SYNC_SOURCES: ${{ inputs.sync_sources }}
+        shell: bash
+        run: |
+          export PARATRANZ_PROJECT_ID=$(jq -er '.zh_CN' paratranz-projects.json)
+          if [ "$SYNC_SOURCES" = true ]; then
+            poetry run python .github/scripts/paratranz.py sync
+          fi
+          poetry run python .github/scripts/paratranz.py export
+      - name: Commit exported translations locally
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- zh_CN
+          if ! git diff --cached --quiet; then
+            git commit -m 'Sync zh_CN from ParaTranz'
+          fi
+      - name: Build archive
+        shell: bash
+        run: |
+          mkdir -p temp assets
+          python .github/scripts/pack.py zh_CN
+          (cd temp && zip -qr ../assets/StargateNH-zh_CN.zip config GregTech_zh_CN.lang)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: StargateNH-zh_CN
+          path: assets/StargateNH-zh_CN.zip
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git push origin HEAD:master
+          tag=zh_CN-latest
+          old_tag=$(git ls-remote origin "refs/tags/$tag" | cut -f1)
+          git push --force-with-lease="refs/tags/$tag:$old_tag" origin "HEAD:refs/tags/$tag"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" assets/StargateNH-zh_CN.zip --clobber
+          else
+            gh release create "$tag" assets/StargateNH-zh_CN.zip --verify-tag --title 'StargateNH 简中汉化包'
+          fi

@@ -10,7 +10,7 @@ text.voidtouched=虚空之触
 
 text.attackdamageequipped=攻击伤害(装备时)
 text.attackdamage=攻击伤害
-text.rangeddamage=Ranged Damage
+text.rangeddamage=远程伤害
 text.radius=格半径
 
 text.eldritchsapping=邪术削弱
@@ -31,8 +31,8 @@ focus.upgrade.sanity.text=这个升级能让你不再因邪术球而获得扭曲
 focus.upgrade.bloodlust.name=嗜血
 focus.upgrade.bloodlust.text=这个升级能让法杖核心如水晶匕首般获得嗜血的能力.
 
-focus.upgrade.persistent.name=Persistent
-focus.upgrade.persistent.text=When the target of this focus dies, disappears or moves out of range, the missile will seek another target of the same type nearby.
+focus.upgrade.persistent.name=持久
+focus.upgrade.persistent.text=当此聚焦目标死亡,消失或移出射程时,导弹将自动搜寻附近同类型的其他目标.
 
 #=========BLOCK NAMES==================
 
@@ -45,7 +45,7 @@ tile.BlockWarpwoodPlanks.name=扭曲木板
 
 #=========ITEM NAMES===================
 
-item.ItemMaterial.name=Resource
+item.ItemMaterial.name=资源
 item.ItemMaterial.0.name=暗影锭
 item.ItemMaterial.1.name=暗影布匹
 item.ItemMaterial.2.name=血腥布匹
@@ -75,7 +75,7 @@ item.ItemVoidwalkerBoots.name=虚空旅行者之靴
 item.ItemWarpedGoggles.name=暗影揭示之护目镜
 item.ItemVoidmetalGoggles.name=虚空暗影揭示之护目镜
 
-item.ItemKatana.name=Fortress Blade
+item.ItemKatana.name=要塞之刃
 item.ItemKatana.0.name=神秘要塞之刃
 item.ItemKatana.1.name=虚空要塞之刃
 item.ItemKatana.2.name=暗影要塞之刃
@@ -118,11 +118,11 @@ item.ItemFocusMeteorology.name=法杖核心:天气
 item.ItemFocusTime.name=法杖核心:时间
 item.ItemFocusVisShard.name=法杖核心:魔力碎片
 
-item.ItemWandRod.name=Warpwood Rod/Staff Core
+item.ItemWandRod.name=扭曲之木杖柄/杖芯
 item.ItemWandRod.0.name=扭曲之木杖柄
 item.ItemWandRod.1.name=扭曲之木杖芯
 
-item.ItemWandCap.name=Cap
+item.ItemWandCap.name=杖端
 item.ItemWandCap.0.name=暗影杖端
 item.ItemWandCap.1.name=魔力布匹杖端
 item.ItemWandCap.2.name=血腥布匹杖端

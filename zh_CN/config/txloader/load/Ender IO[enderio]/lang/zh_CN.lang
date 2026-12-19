@@ -19,7 +19,7 @@ item.enderio.itemEnderface.name=末影面板
 
 #Conduits
 enderio.blockConduitBundle=导管接口
-tile.blockConduitFacade.name=Conduit Facade
+tile.blockConduitFacade.name=导管框架
 enderio.blockConduitFacade=导管框架
 item.enderio.itemConduitFacade.name=导管框架
 item.enderio.itemConduitFacade.hardened.name=硬化导管框架
@@ -30,12 +30,12 @@ item.enderio.itemConduitFacade.tooltip.detailed.line3=当手里拿着一个扳�
 item.enderio.itemConduitFacade.tooltip.detailed.line4=导管框架隐藏
 item.enderio.itemConduitFacade.hardened.tooltip=硬化: 抵抗破坏以及爆炸
 
-item.itemPowerConduit.name=Energy Conduit
+item.itemPowerConduit.name=能量导管
 enderio.itemPowerConduit.name=能量导管
 enderio.itemPowerConduitEnhanced.name=强化能量导管
 enderio.itemPowerConduitEnder.name=末影能量导管
 
-item.itemPowerConduitEndergy.name=Energy Conduit
+item.itemPowerConduitEndergy.name=能量导管
 enderio.itemPowerConduitEndergyCrude.name=复合粘土能量导管
 enderio.itemPowerConduitEndergyIron.name=铁制能量导管
 enderio.itemPowerConduitEndergyAluminum.name=铝制能量导管
@@ -49,12 +49,12 @@ enderio.itemPowerConduitEndergyCrystallinePinkSlime.name=晶化粉红史莱姆�
 enderio.itemPowerConduitEndergyMelodic.name=旋律合金能量导管
 enderio.itemPowerConduitEndergyStellar.name=恒星合金能量导管
 
-item.itemRedstoneConduit.name=Redstone Conduit
+item.itemRedstoneConduit.name=红石导管
 enderio.itemRedstoneConduit.name=红石导管
 enderio.itemRedstoneConduitSwitch.name=导管开关
 enderio.itemRedstoneConduitInsulated.name=绝缘红石导管
 
-item.itemLiquidConduit.name=Fluid Conduit
+item.itemLiquidConduit.name=流体导管
 enderio.itemLiquidConduit.name=流体导管
 enderio.itemLiquidConduitAdvanced.name=高压流体导管
 enderio.itemLiquidConduitEnder.name=末影流体导管
@@ -62,10 +62,10 @@ enderio.itemLiquidConduitCrystallineEnder.name=晶化合金末影流体导管
 enderio.itemLiquidConduitCrystallinePinkSlimeEnder.name=晶化粉红史莱姆末影流体导管
 enderio.itemLiquidConduitMelodicEnder.name=旋律合金末影流体导管
 enderio.itemLiquidConduitStellarEnder.name=恒星合金末影流体导管
-enderio.itemLiquidConduitPrismaticNaquadahEnder.name=Prismatic Naquadah Ender Fluid Conduit
-enderio.itemLiquidConduitFluxedEnder.name=Fluxed Ender Fluid Conduit
-enderio.itemLiquidConduitTranscendentEnder.name=Transcendent Ender Fluid Conduit
-enderio.itemLiquidConduitCosmicEnder.name=Cosmic Ender Fluid Conduit
+enderio.itemLiquidConduitPrismaticNaquadahEnder.name=海晶硅岩末影流体导管
+enderio.itemLiquidConduitFluxedEnder.name=通流末影流体导管
+enderio.itemLiquidConduitTranscendentEnder.name=超时空末影流体导管
+enderio.itemLiquidConduitCosmicEnder.name=寰宇末影流体导管
 enderio.itemLiquidConduit.lockedType=流体种类锁定为
 enderio.itemLiquidConduit.unlockedType=流体种类解锁
 enderio.itemLiquidConduit.lockedWaila=锁定为
@@ -80,13 +80,13 @@ enderio.itemLiquidConduitEnder.tooltip.detailed.line1=流体即时远距离传�
 enderio.itemLiquidConduitEnder.tooltip.detailed.line2=允许多种流体
 enderio.itemLiquidConduitEnder.tooltip.detailed.line3=同时被传送
 
-item.itemItemConduit.name=Item Conduit
+item.itemItemConduit.name=物品导管
 enderio.itemItemConduit.name=物品导管
 
-item.itemBasicFilterUpgrade.name=Item Filter
+item.itemBasicFilterUpgrade.name=物品过滤
 enderio.filterUpgradeBasic.name=基础物品过滤器
 enderio.filterUpgradeAdvanced.name=高级物品过滤器
-item.itemBigFilterUpgrade.name=Big Item Filter
+item.itemBigFilterUpgrade.name=大型物品过滤器
 enderio.filterUpgradeBig.name=大型物品过滤器
 enderio.filterUpgradeBigAdvanced.name=高级大型物品过滤器
 enderio.itemConduitFilterUpgrade=物品导管升级
@@ -131,7 +131,7 @@ item.itemExtractSpeedDowngrade.tooltip.basic.line1=给物品导管使用的降�
 item.itemExtractSpeedDowngrade.tooltip.detailed.line1=将每次提取的速度
 item.itemExtractSpeedDowngrade.tooltip.detailed.line2=减至1
 
-item.itemFunctionUpgrade.name=Remote Awareness Upgrade
+item.itemFunctionUpgrade.name=远程接入升级
 item.itemInventoryPanelUpgrade.name=远程接入升级
 item.itemInventoryPanelUpgrade.tooltip.basic.line1=存储控制面板远程接入升级
 item.itemInventoryPanelUpgrade.tooltip.detailed.line1=给物品导管使用的功能升级
@@ -147,12 +147,12 @@ enderio.itemGasConduit.tooltip.maxExtract=最大提取速率：
 enderio.itemGasConduit.tooltip.maxIo=最大IO:
 enderio.itemGasConduit.tooltip.detailed.line1=传送和通用机械兼容的气体
 
-item.itemMEConduit.name=ME Conduit
+item.itemMEConduit.name=ME导管
 enderio.itemMEConduit.name=ME导管
 enderio.itemMEConduitDense.name=致密ME导管
 enderio.itemMEConduit.channelsUsed=第{0,number}频道, 共{1,number}频道
 
-item.itemOCConduit.name=Network Conduit (OC)
+item.itemOCConduit.name=网络导管（OC）
 enderio.itemOCConduit.name=网络导管(OC)
 
 #Entity
@@ -160,7 +160,7 @@ entity.witherSkeleton.name=凋灵骷髅
 
 #Materials
 enderio.itemMaterial.name=材料
-item.itemMaterial.name=Materials
+item.itemMaterial.name=材料
 enderio.silicon.name=硅
 enderio.conduitBinder.name=导管粘合剂
 enderio.binderComposite.name=粘合胚料
@@ -237,7 +237,7 @@ enderio.gas.gasTick=气体每t
 
 #Materials
 enderio.itemMachinePart.name=机器零件
-item.itemMachinePart.name=Machine Parts
+item.itemMachinePart.name=机械零件
 enderio.machineChassi.name=机器框架
 enderio.basicGear.name=基础齿轮
 enderio.soulMachineChassi.name=灵魂机器框架
@@ -248,7 +248,7 @@ enderio.enderCrystal.name=末影晶体
 enderio.attractorCrystal.name=诱引晶体
 enderio.weatherCrystal.name=天气晶体
 
-item.itemGrindingBall.name=Grinding Ball
+item.itemGrindingBall.name=磨球
 enderio.darkGrindingBall.name=玄钢磨珠
 enderio.electricalGrindingBall.name=电工钢磨珠
 enderio.energeticGrindingBall.name=充能合金磨珠
@@ -282,7 +282,7 @@ enderio.itemPowderIngot=粉和粒
 
 #Alloys
 enderio.itemAlloy.name=合金锭
-item.itemAlloy.name=Alloy
+item.itemAlloy.name=合金
 enderio.electricalSteel.name=电工钢锭
 enderio.energeticAlloy.name=充能合金锭
 enderio.phasedGold.name=跃动合金锭
@@ -295,7 +295,7 @@ enderio.soularium.name=魂金锭
 enderio.endSteel.name=末地钢锭
 enderio.endSteelNugget.name=末地钢粒
 
-item.itemAlloyEndergy.name=Alloy
+item.itemAlloyEndergy.name=合金
 enderio.crudeSteel.name=复合粘土
 enderio.crystallineAlloy.name=晶化合金
 enderio.melodicAlloy.name=旋律合金
@@ -304,7 +304,7 @@ enderio.crystallinePinkSlime.name=晶化粉红史莱姆
 enderio.energeticSilver.name=充能银
 enderio.vividAlloy.name=生动合金
 
-item.itemGrindingBallEndergy.name=Grinding Ball
+item.itemGrindingBallEndergy.name=磨球
 enderio.crudeSteelGrindingBall.name=复合粘土磨珠
 enderio.crystallineAlloyGrindingBall.name=晶化合金磨珠
 enderio.melodicAlloyGrindingBall.name=旋律合金磨珠
@@ -343,7 +343,7 @@ tile.enderio.darkSteel.name=玄钢块
 tile.enderio.soularium.name=魂金块
 tile.enderio.endSteel.name=末地钢块
 
-tile.blockIngotStorageEndergy.name=Alloy Block
+tile.blockIngotStorageEndergy.name=合金块
 tile.enderio.crudeSteel.name=复合粘土块
 tile.enderio.crystallineAlloy.name=晶化合金块
 tile.enderio.melodicAlloy.name=旋律合金块
@@ -353,7 +353,7 @@ tile.enderio.energeticSilver.name=充能银块
 tile.enderio.vividAlloy.name=生动合金块
 
 #Powder / Ingot
-item.itemPowderIngot.name=Powder
+item.itemPowderIngot.name=粉
 enderio.powderCoal.name=煤粉
 enderio.powderIron.name=铁粉
 enderio.powderGold.name=金粉
@@ -365,7 +365,7 @@ enderio.ingotEnderiumBase.name=末影锭粗胚
 
 #Capacitors
 enderio.itemBasicCapacitor.name=电容
-item.itemBasicCapacitor.name=Capacitor
+item.itemBasicCapacitor.name=电容
 enderio.basicCapacitor.name=基础电容
 enderio.activatedCapacitor.name=双层电容
 enderio.enderCapacitor.name=八位电容
@@ -377,14 +377,14 @@ enderio.endergeticCapacitor.name=充能银电容
 enderio.endergisedCapacitor.name=生动合金电容
 enderio.totemicCapacitor.name=不死图腾电容
 
-enderio.machine.tooltip.upgrade.name=Machine Upgrade
+enderio.machine.tooltip.upgrade.name=机器升级
 enderio.machine.tooltip.upgrade=机器升级
-enderio.machine.tooltip.upgrade.tier=Tier: 
-enderio.machine.tooltip.upgrade.energyreceived=Max Energy Received: 
-enderio.machine.tooltip.upgrade.energyextracted=Max Energy Extracted: 
-enderio.machine.tooltip.upgrade.farmstation=Farming station radius: 
-enderio.machine.tooltip.upgrade.energystorage=Max energy storage: 
-enderio.machine.tooltip.upgrade.range=Range upgrade:
+enderio.machine.tooltip.upgrade.tier=等级:
+enderio.machine.tooltip.upgrade.energyreceived=最大能量接收：
+enderio.machine.tooltip.upgrade.energyextracted=最大能量提取：
+enderio.machine.tooltip.upgrade.farmstation=种植站半径：
+enderio.machine.tooltip.upgrade.energystorage=最大能量存储：
+enderio.machine.tooltip.upgrade.range=范围升级：
 enderio.machine.tooltip.clearConfig=这会清除所有存储的数据!
 
 #Machines
@@ -419,7 +419,7 @@ enderio.maxSolorProduction=最大输出
 enderio.tooltip.efficiency=效率
 enderio.tooltip.sunlightBlocked=天空被挡住了!
 
-tile.blockElectricLight.name=Powered Light
+tile.blockElectricLight.name=电灯
 item.itemElectricLight.name=电灯
 item.itemElectricLight.tooltip.detailed.line1=当提供能量与红石信
 item.itemElectricLight.tooltip.detailed.line2=号时能照亮大片区域
@@ -437,7 +437,7 @@ item.itemLightInverted.name=灯(反相)
 item.itemLightInverted.tooltip.detailed.line1=能提供照明
 item.itemLightInverted.tooltip.detailed.line2=有红石信号时熄灭
 
-tile.blockLightNode.name=Light Node
+tile.blockLightNode.name=明亮节点
 
 item.itemWirelessLight.name=无线灯
 item.itemWirelessLight.tooltip.detailed.line1=提供能量和红石信号
@@ -451,7 +451,7 @@ item.itemWirelessLightInverted.tooltip.detailed.line3=有红石信号时熄灭
 item.itemWirelessLightInverted.tooltip.detailed.line4=可从无线充能器接收能量.
 
 
-tile.blockCapBank.name=Capacitor Bank
+tile.blockCapBank.name=电容库
 tile.blockCapBank.creative.name=创造模式电容库
 tile.blockCapBank.simple.name=基础电容库
 tile.blockCapBank.activated.name=电容库
@@ -467,7 +467,7 @@ enderio.capbank.maxIO=最大输入/输出
 enderio.capbank.maxIn=最大输入
 enderio.capbank.maxOut=最大输出
 enderio.capbank.change=I/O
-enderio.capbank.iodisplay.stable=I/O
+enderio.capbank.iodisplay.stable=平衡
 enderio.capbank.iodisplay.gain=内
 enderio.capbank.iodisplay.loss=外
 enderio.capbank.iodisplay.input=输入
@@ -527,9 +527,9 @@ tile.blockEnchanter.name=附魔器
 tile.blockEnchanter.tooltip.detailed.line1=使用XP让物品与
 tile.blockEnchanter.tooltip.detailed.line2=来制作附魔书
 tile.blockEnchanter.tooltip.detailed.line3=附魔书创造!
-tile.blockEnchanter.tooltip.detailed.line4=Outputs a comparator signal
-tile.blockEnchanter.tooltip.detailed.line5=based on the second slot's
-tile.blockEnchanter.tooltip.detailed.line6=count, and works with hoppers
+tile.blockEnchanter.tooltip.detailed.line4=输出一个可被比较器检测的信号
+tile.blockEnchanter.tooltip.detailed.line5=依据机器内的第二个格子的
+tile.blockEnchanter.tooltip.detailed.line6=存量，可搭配漏斗使用
 
 tile.blockCombustionGenerator.name=燃烧发电机
 tile.blockCombustionGenerator.tooltip.detailed.line1=燃烧流体燃料产生能量
@@ -651,13 +651,13 @@ tile.blockWeatherObelisk.name=气象方尖碑
 tile.blockWeatherObelisk.tooltip.detailed.line1=改变当前天气
 tile.blockWeatherObelisk.tooltip.detailed.line2=需要大量能量
 tile.blockWeatherObelisk.tooltip.detailed.line3=和催化物品
-tile.blockWeatherObelisk.tooltip.detailed.line4=Liquid Sunshine: Sun
-tile.blockWeatherObelisk.tooltip.detailed.line5=Cloud Seed: Rain
-tile.blockWeatherObelisk.tooltip.detailed.line6=Concentrated Cloud Seed: Thunder
+tile.blockWeatherObelisk.tooltip.detailed.line4=液态阳光：晴天
+tile.blockWeatherObelisk.tooltip.detailed.line5=云之精华：雨天
+tile.blockWeatherObelisk.tooltip.detailed.line6=浓缩云之精华：雷暴天
 
-tile.blockInhibitorObelisk.name=Inhibitor Obelisk
+tile.blockInhibitorObelisk.name=传送抑制方尖碑
 
-tile.blockBuffer.name=Buffer 
+tile.blockBuffer.name=缓存
 tile.blockBuffer.item.name=物品缓存器
 tile.blockBuffer.power.name=能量缓存器
 tile.blockBuffer.omni.name=多功能缓存器
@@ -732,7 +732,7 @@ tile.blockDarkSteelPressurePlate.silent.tooltip.detailed.line2=可在喷涂机�
 tile.blockDarkSteelPressurePlate.silent.tooltip.detailed.line3=当使用纯净玻璃喷涂时,
 tile.blockDarkSteelPressurePlate.silent.tooltip.detailed.line4=无声玄钢压力板能隐形
 
-tile.blockDarkSteelAnvil.name=Dark Steel Anvil
+tile.blockDarkSteelAnvil.name=玄钢砧
 tile.blockDarkSteelAnvil.intact.name=玄钢砧
 tile.blockDarkSteelAnvil.slightlyDamaged.name=轻微破损的玄钢砧
 tile.blockDarkSteelAnvil.veryDamaged.name=严重破损的玄钢砧
@@ -787,23 +787,23 @@ enderio.itemCoordSelector.chat.newCoords=新坐标: %s
 enderio.itemCoordSelector.chat.setCoords=设置坐标: %s
 enderio.itemCoordSelector.chat.newDimension=新维度: %s%s
 enderio.itemCoordSelector.chat.setDimension=设置维度: %s%s
-enderio.itemConduitProbe.chat.copied=Copied conduit settings
-enderio.itemOCConduit.chat.channel=Channel %s at %s
-enderio.itemOCConduit.chat.connectedTo=Connected to: %s
-enderio.itemOCConduit.chat.nodeAt=%s at %s
-enderio.itemOCConduit.chat.noConnections=No connections at %s
-enderio.itemOCConduit.chat.noNetwork=No network at %s
+enderio.itemConduitProbe.chat.copied=已复制导管设置
+enderio.itemOCConduit.chat.channel=频道%s位于%s
+enderio.itemOCConduit.chat.connectedTo=连接到：%s
+enderio.itemOCConduit.chat.nodeAt=%s位于%s
+enderio.itemOCConduit.chat.noConnections=在%s处没有连接
+enderio.itemOCConduit.chat.noNetwork=在%s处没有网络
 
 #Painter
 tile.blockPainter.name=喷涂机
 enderio.blockPainter.paintedWith=喷涂:
-enderio.blockPainter.paintedWith.none=§onothing§r
+enderio.blockPainter.paintedWith.none=§o无§r
 tile.blockPaintedFence.name=喷涂栅栏
 tile.blockPaintedFenceGate.name=喷涂门
 tile.blockPaintedWall.name=喷涂墙
 tile.blockPaintedStair.name=喷涂楼梯
 tile.blockPaintedSlab.name=喷涂台阶
-tile.blockPaintedSlabDouble.name=Painted Slab
+tile.blockPaintedSlabDouble.name=喷涂台阶
 tile.blockPaintedDoubleSlab.name=喷涂台阶
 tile.blockPaintedGlowstone.name=喷涂萤石
 tile.blockPaintedCarpet.name=喷涂地毯
@@ -855,7 +855,7 @@ item.itemXpTransfer.tooltip.detailed.line2=流体储罐来获取经验
 item.itemXpTransfer.tooltip.detailed.line3=Shift右击将经验
 item.itemXpTransfer.tooltip.detailed.line4=灌入其中
 
-item.itemFrankenSkull.name=Zombie Electrode
+item.itemFrankenSkull.name=僵尸电极
 skullZombieElectrode.name=僵尸电极
 skullZombieController.name=Z-逻辑控制器
 skullZombieFrankenstien.name=人造僵尸
@@ -993,8 +993,8 @@ enderio.darksteel.upgrade.gogglesOfRevealing.tooltip.detailed.line1=魔力减免
 enderio.darksteel.upgrade.gogglesOfRevealing.enabled=魔法已经显现出来
 enderio.darksteel.upgrade.gogglesOfRevealing.disabled=魔法隐藏在了普通视野当中
 
-enderio.darksteel.upgrade.trackmansGoggles.name=Trackman's Goggles
-enderio.darksteel.upgrade.trackmansGoggles.tooltip.detailed.line1=Show infrastructure and anchor auras
+enderio.darksteel.upgrade.trackmansGoggles.name=铁路工护目镜
+enderio.darksteel.upgrade.trackmansGoggles.tooltip.detailed.line1=显示基础设施与锚光环
 
 enderio.darksteel.upgrade.naturalistEye.name=自然之眼
 enderio.darksteel.upgrade.naturalistEye.tooltip.detailed.line1=显示已授粉的树叶
@@ -1120,10 +1120,10 @@ enderio.gui.machine.side.west=西
 enderio.gui.machine.side.east=东
 enderio.gui.machine.side.up=上
 enderio.gui.machine.side.down=下
-enderio.gui.machine.weather.control=Control Mode
-enderio.gui.machine.weather.redstone=Launch on Redstone Signal
-enderio.gui.machine.weather.manual=Launch Manually
-enderio.gui.machine.weather.run=Launch
+enderio.gui.machine.weather.control=控制模式
+enderio.gui.machine.weather.redstone=红石信号触发
+enderio.gui.machine.weather.manual=手动触发
+enderio.gui.machine.weather.run=触发
 
 
 #Power Monitor
@@ -1158,8 +1158,8 @@ enderio.gui.mjReader.insertedInto=将输送至：
 enderio.gui.mjReader.noItems=未接收到物品.
 enderio.gui.mjReader.noItem=无法接收
 enderio.gui.mjReader.receiveItems=可接收物品自：
-enderio.gui.mjReader.receiveItem=Can receive %s from:
-enderio.gui.mjReader.distance=Distance [%s]
+enderio.gui.mjReader.receiveItem=可从以下方向接收 %s：
+enderio.gui.mjReader.distance=距离[%s]
 
 #CapactorBank
 enderio.gui.capBank.inputRs=输入红石控制
@@ -1213,14 +1213,14 @@ enderio.stirlingGenerator.upgrades={0} 提供 {2}{1,number,#.#}x{3} 的效率
 enderio.stirlingGenerator.remaining=残余 {0,number,percent}|{1,choice,0#|0<{1}m }{2,number}s|{3,number,#,###} RF
 
 # Block buffers
-enderio.gui.blockBuffer.name=Buffer 
-enderio.gui.blockBuffer.item.name=Item Buffer
-enderio.gui.blockBuffer.power.name=Power Buffer
-enderio.gui.blockBuffer.omni.name=Omni Buffer
-enderio.gui.blockBuffer.creative.name=Creative Buffer
+enderio.gui.blockBuffer.name=缓存
+enderio.gui.blockBuffer.item.name=物品缓存器
+enderio.gui.blockBuffer.power.name=能量缓存器
+enderio.gui.blockBuffer.omni.name=多功能缓存器
+enderio.gui.blockBuffer.creative.name=创造缓存器
 
 #Travel Blocks
-enderio.gui.travelAccessable.privateBlock=Only %s may change this blocks settings.
+enderio.gui.travelAccessable.privateBlock=只有%s可以更改此方块的设置。
 enderio.gui.travelAccessable.public=公共
 enderio.gui.travelAccessable.private=私有
 enderio.gui.travelAccessable.protected=被保护
@@ -1444,7 +1444,7 @@ enderio.category.darksteelarmor=玄钢护甲
 enderio.category.tools=末影接口 - 工具
 enderio.keybind.glidertoggle=滑翔开关
 enderio.keybind.gogglesofrevealing=揭示护目镜
-enderio.keybind.trackmansgoggles=Trackman's Goggles
+enderio.keybind.trackmansgoggles=铁路工护目镜
 enderio.keybind.nightvision=夜视
 enderio.keybind.soundlocator=声波定位
 enderio.keybind.speed=速度

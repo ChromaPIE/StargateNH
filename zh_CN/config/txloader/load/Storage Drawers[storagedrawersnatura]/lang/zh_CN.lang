@@ -1,7 +1,7 @@
 itemGroup.storageDrawersNatura=储物抽屉|Natura
 
 # Blocks
-tile.storagedrawersnatura.fullDrawers1.name=Drawer
+tile.storagedrawersnatura.fullDrawers1.name=抽屉
 tile.storagedrawersnatura.fullDrawers1.eucalyptus.name=桉树抽屉
 tile.storagedrawersnatura.fullDrawers1.sakura.name=樱花树抽屉
 tile.storagedrawersnatura.fullDrawers1.ghostwood.name=幽魂树抽屉
@@ -76,7 +76,7 @@ tile.storagedrawersnatura.halfDrawers4.willow.name=小型柳树抽屉(2x2)
 tile.storagedrawersnatura.halfDrawers4.darkwood.name=小型黑暗树抽屉(2x2)
 tile.storagedrawersnatura.halfDrawers4.fusewood.name=小型熔融树抽屉(2x2)
 
-tile.storagedrawersnatura.trim.name=Trim
+tile.storagedrawersnatura.trim.name=桥接方块
 tile.storagedrawersnatura.trim.eucalyptus.name=桉树桥接方块
 tile.storagedrawersnatura.trim.sakura.name=樱花树桥接方块
 tile.storagedrawersnatura.trim.ghostwood.name=幽魂树桥接方块

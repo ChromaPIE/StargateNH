@@ -239,7 +239,7 @@ item.railcraft.part.railbed.stone.name=石制轨座
 item.railcraft.part.railbed.wood.name=木制轨座
 item.railcraft.part.rebar.name=钢筋
 item.railcraft.part.signal.lamp.name=信号灯
-item.railcraft.part.tie.name=Tie
+item.railcraft.part.tie.name=枕
 item.railcraft.part.tie.stone.name=枕石
 item.railcraft.part.tie.wood.name=枕木
 item.railcraft.part.turbine.blade.name=涡轮机轮叶
@@ -414,7 +414,7 @@ railcraft.gui.electric.meter.charge=电量: @.2fc | 电流: @.2fc/t | 损耗: @.
 railcraft.gui.energy.loader.empty=空
 railcraft.gui.energy.loader.fill=强制装满
 railcraft.gui.energy.unloader.wait=等待直至全空
-railcraft.gui.energy.cart.power.label=Power Level:
+railcraft.gui.energy.cart.power.label=能量等级监测器：
 
 railcraft.gui.engrave.entercode=输入解锁密码:
 railcraft.gui.engrave.getmore1=访问以下链接
@@ -1244,4 +1244,4 @@ tile.railcraft.worldlogic.name=硝石刷新器
 
 tooltip.wawla.tooltype.crowbar=撬棍
 
-tile.railcraft.default.name=Track
+tile.railcraft.default.name=轨道

@@ -1,7 +1,7 @@
 itemGroup.storageDrawersMisc=储物抽屉|杂项
 
 # Blocks
-tile.storagedrawersmisc.fullDrawers1.name=Drawer
+tile.storagedrawersmisc.fullDrawers1.name=抽屉
 tile.storagedrawersmisc.fullDrawers1.ebxl_acacia.name=刺槐抽屉
 tile.storagedrawersmisc.fullDrawers1.ebxl_autumn.name=秋树抽屉
 tile.storagedrawersmisc.fullDrawers1.ebxl_baldcypress.name=落羽松抽屉
@@ -116,7 +116,7 @@ tile.storagedrawersmisc.halfDrawers4.immeng_treated.name=小型防腐木抽屉(2
 tile.storagedrawersmisc.halfDrawers4.botania_livingwood.name=小型活木抽屉(2x2)
 tile.storagedrawersmisc.halfDrawers4.botania_dreamwood.name=小型梦之木抽屉(2x2)
 
-tile.storagedrawersmisc.trim.name=Trim
+tile.storagedrawersmisc.trim.name=桥接方块
 tile.storagedrawersmisc.trim.ebxl_acacia.name=刺槐桥接方块
 tile.storagedrawersmisc.trim.ebxl_autumn.name=秋树桥接方块
 tile.storagedrawersmisc.trim.ebxl_baldcypress.name=落羽松桥接方块

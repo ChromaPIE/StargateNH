@@ -1,7 +1,7 @@
 ##################################################
 ## Items
 
-item.honeyComb.name=Comb
+item.honeyComb.name=蜂窝
 extrabees.item.comb.barren=贫瘠蜂窝
 extrabees.item.comb.rotten=腐肉蜂窝
 extrabees.item.comb.bone=骨头蜂窝
@@ -75,7 +75,7 @@ extrabees.item.comb.yellorium=黄铀蜂窝
 extrabees.item.comb.cyanite=蓝晶蜂窝
 extrabees.item.comb.blutonium=蓝钚蜂窝
 
-item.honeyDrop.name=Drop
+item.honeyDrop.name=蜂蜜滴
 extrabees.item.honeydrop.energy=能量液滴
 extrabees.item.honeydrop.acid=酸液液滴
 extrabees.item.honeydrop.poison=剧毒液滴
@@ -106,14 +106,14 @@ extrabees.item.honeydrop.limegreen=染色蜜汁（黄绿）
 extrabees.item.honeydrop.magenta=染色蜜汁（品红）
 extrabees.item.honeydrop.lightgray=染色蜜汁（淡灰）
 
-item.propolis.name=Propolis
+item.propolis.name=蜂胶
 extrabees.item.propolis.water=含水蜂胶
 extrabees.item.propolis.oil=石油蜂胶
 extrabees.item.propolis.fuel=燃油蜂胶
 extrabees.item.propolis.creosote=杂酚油蜂胶
 extrabees.item.propolis.peat=泥炭蜂胶
 
-item.hiveFrame.name=Hive Frame
+item.hiveFrame.name=蜂箱框架
 extrabees.item.frame.cocoa=巧克力框架
 extrabees.item.frame.cage=约束框架
 extrabees.item.frame.soul=灵魂框架
@@ -131,12 +131,12 @@ extrabees.item.template.corrupted=脏的模版
 extrabees.item.template.name=%s 模版
 extrabees.item.template.empty=空白模版
 
-item.dictionary.name=Apiarist Database
+item.dictionary.name=养蜂员数据库
 extrabees.item.database=养蜂员数据库
 extrabees.item.masterDatabase=养蜂大师数据库
 extrabees.item.database.tooltip=风光尽在盒中
 
-item.misc.name=Resource
+item.misc.name=资源
 extrabees.item.scentedGear=飘香齿轮
 extrabees.item.diamondShard=钻石碎片
 extrabees.item.emeraldShard=绿宝石碎片
@@ -201,7 +201,7 @@ extrabees.machine.alveay.lighting.info=蜂箱组日光灯欺骗了蜜蜂，让�
 extrabees.machine.alveay.unlighting=蜂箱组遮光器
 extrabees.machine.alveay.unlighting.info=蜂箱组遮光器可以欺骗那些蜜蜂，让他们觉得白天也是夜晚。
 
-tile.alveary.name=Mutator
+tile.alveary.name=基因突变器
 extrabees.machine.alveay.mutator=基因突变器
 extrabees.machine.alveay.mutator.info=基因突变器使用诱变剂来诱导基因突变。
 extrabees.machine.alveay.mutator.tooltip=诱变剂

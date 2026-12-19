@@ -256,12 +256,12 @@ item.iguana.tcon.clayBucket.Ender.name=粘土桶(液态末影)
 item.iguana.tcon.clayBucket.Slime.name=粘土桶(史莱姆粘液)
 item.iguana.tcon.clayBucket.PigIron.name=粘土桶(熔融生铁)
 item.iguana.tcon.clayBucket.Glue.name=粘土桶(凝胶)
-item.iguana.tcon.clayBucket.Quartz.name=Molten Quartz Clay Bucket
+item.iguana.tcon.clayBucket.Quartz.name=黏土熔融石英桶
 
-item.iguana.tcon.clayBucket.creosote.name=Creosote Clay Bucket
-item.iguana.tcon.clayBucket.oil.name=Oil Clay Bucket
-item.iguana.tcon.clayBucket.poison.name=Poison Clay Bucket
-item.iguana.tcon.clayBucket.blood.name=Blood Clay Bucket
+item.iguana.tcon.clayBucket.creosote.name=杂酚油黏土桶
+item.iguana.tcon.clayBucket.oil.name=石油黏土桶
+item.iguana.tcon.clayBucket.poison.name=毒液黏土桶
+item.iguana.tcon.clayBucket.blood.name=血黏土桶
 
 item.iguana.tcon.sawArdite.name=熔焱手锯
 item.iguana.tcon.sawCobalt.name=钴手锯

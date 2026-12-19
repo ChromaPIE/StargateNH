@@ -1,7 +1,7 @@
 itemGroup.storageDrawersForestry=储物抽屉|林业
 
 # Blocks
-tile.storagedrawersforestry.fullDrawers1.name=Drawer
+tile.storagedrawersforestry.fullDrawers1.name=抽屉
 tile.storagedrawersforestry.fullDrawers1.larch.name=落叶树抽屉
 tile.storagedrawersforestry.fullDrawers1.teak.name=柚树抽屉
 tile.storagedrawersforestry.fullDrawers1.acacia.name=金合欢抽屉
@@ -156,7 +156,7 @@ tile.storagedrawersforestry.halfDrawers4.padauk.name=小型紫檀树抽屉(2x2)
 tile.storagedrawersforestry.halfDrawers4.cocobolo.name=小型黄檀树抽屉(2x2)
 tile.storagedrawersforestry.halfDrawers4.zebrawood.name=小型斑木树抽屉(2x2)
 
-tile.storagedrawersforestry.trim.name=Trim
+tile.storagedrawersforestry.trim.name=桥接方块
 tile.storagedrawersforestry.trim.larch.name=落叶树桥接方块
 tile.storagedrawersforestry.trim.teak.name=柚树桥接方块
 tile.storagedrawersforestry.trim.acacia.name=金合欢桥接方块

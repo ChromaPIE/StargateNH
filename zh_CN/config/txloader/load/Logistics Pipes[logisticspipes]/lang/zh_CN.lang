@@ -137,7 +137,7 @@ item.PipeItemsInvSysConnector.tip1=类型：桥接
 item.PipeItemsInvSysConnector.tip2= - 通过外部运输方式
 item.PipeItemsInvSysConnector.tip3=   (比如末影箱、矿车或其他管道)
 item.PipeItemsInvSysConnector.tip4=   将两个物流网络连接到一起
-item.PipeItemsInvSysConnector.tip5=   can get clever with trains too...
+item.PipeItemsInvSysConnector.tip5= 
 
 item.PipeItemsSystemEntranceLogistics=物流系统入口管道
 item.PipeItemsSystemEntranceLogistics.name=物流系统入口管道
@@ -183,10 +183,10 @@ item.PipeFluidSatellite.name=物流流体卫星管道
 item.PipeBlockRequestTable=物流请求桌
 item.PipeBlockRequestTable.name=物流请求桌
 
-item.logisticspipes.tip.active_destination=Valid destination for %cYELLOW Active%cGRAY  routes
-item.logisticspipes.tip.passive_destination=Valid destination for %cYELLOW Passive%cGRAY  routes
-item.logisticspipes.tip.active_source=Valid source for %cYELLOW Active%cGRAY  routes
-item.logisticspipes.tip.passive_source=Valid source for %cYELLOW Passive%cGRAY  routes
+item.logisticspipes.tip.active_destination=%cYELLOW Active%cGRAY 路径的有效目标
+item.logisticspipes.tip.passive_destination=%cYELLOW Passive%cGRAY 路径的有效目标
+item.logisticspipes.tip.active_source=%cYELLOW Active%cGRAY 路径的有效来源
+item.logisticspipes.tip.passive_source=%cYELLOW Passive%cGRAY 路径的有效来源
 
 # Modules
 
@@ -350,14 +350,14 @@ misc.extractionmode.Leave1PerType=每种物品留一个
 misc.selectType=选择类型
 misc.selectOreDict=选择矿词类型
 
-LogisticsPipes Pipe Block.name=LogisticsPipes Pipe Block
+LogisticsPipes Pipe Block.name=LogisticsPipes管道方块
 
 #Misc Chat messages
 
 lp.chat.slotnotfound=抱歉，无法找到目标格子。请重试。
 lp.chat.permissiondenied=请求被拒绝
 lp.chat.connectedtopipe=连接到管道
-lp.chat.satelliteid.set=Satellite ID set to %d
+lp.chat.satelliteid.set=卫星ID已设置为%d
 lp.misc.noenergy=没有能量
 lp.hud.config.chassie.enabled=启用底盘。
 lp.hud.config.chassie.disabled=禁用底盘。
@@ -374,7 +374,7 @@ lp.hud.config.satellite.disabled=禁用卫星。
 
 # GUI
 
-gui.logisticspipes.inventory.title=Inventory
+gui.logisticspipes.inventory.title=存储空间
 gui.itemsink.Yes=是
 gui.itemsink.No=否
 gui.itemsink.Defaultroute=默认路径
@@ -443,33 +443,33 @@ gui.powerjunction.MaxStorage=/ %s LP
 gui.powerprovider.PowerLevel=%s
 gui.powerprovider.MaxStorage=%s
 
-gui.requesttable.RequestItems=Request items
-gui.requesttable.Sort=Sort:
-gui.requesttable.Popup=Popup
+gui.requesttable.RequestItems=请求物品
+gui.requesttable.Sort=排序：
+gui.requesttable.Popup=弹出
 
 gui.sortmode.id=ID
-gui.sortmode.size=SIZE
-gui.sortmode.name=NAME
+gui.sortmode.size=大小
+gui.sortmode.name=名称
 
-gui.module.requestedItems=Requested items
-gui.module.ModuleExtractor=Extract orientation
-gui.module.ModuleTerminus=Terminated items
-gui.module.ModuleAdvancedExtractor=Item list
-gui.module.ModuleProvider=Items to provide (or empty for all)
-gui.module.ModuleProvider.ExcessInventory=Excess Inventory:
-gui.module.ModuleElectricManager.ExcessInventory=Electric Items
-gui.module.ModuleThaumicAspectSink=Aspect Reader
-gui.module.ModuleThaumicAspectSink.sunk=Sunk Aspects
-gui.module.ModuleEnchantmentSink=Requested Enchanted items
-gui.module.ModuleCCBasedQuickSort=Timeout Timer
-gui.module.ModuleCCBasedQuickSort.ticks=%s ticks
+gui.module.requestedItems=请求的物品
+gui.module.ModuleExtractor=提取方向
+gui.module.ModuleTerminus=已终止的物品
+gui.module.ModuleAdvancedExtractor=物品列表
+gui.module.ModuleProvider=要供应的物品(留空供应所有物品)
+gui.module.ModuleProvider.ExcessInventory=库存过剩：
+gui.module.ModuleElectricManager.ExcessInventory=用电物品
+gui.module.ModuleThaumicAspectSink=要素阅读器
+gui.module.ModuleThaumicAspectSink.sunk=沉沦要素
+gui.module.ModuleEnchantmentSink=请求附魔物品
+gui.module.ModuleCCBasedQuickSort=超时计时器
+gui.module.ModuleCCBasedQuickSort.ticks=%s 刻
 
-gui.hudglasses.ChassiePipe=HUD Chassie Pipe
-gui.hudglasses.CraftingPipe=HUD Crafting Pipe
-gui.hudglasses.InvSysConPipe=HUD InvSysCon Pipe
-gui.hudglasses.PowerJunction=HUD Power Junction
-gui.hudglasses.ProviderPipe=HUD Provider Pipe
-gui.hudglasses.SatellitePipe=HUD Satellite Pipe
+gui.hudglasses.ChassiePipe=HUD 底盘管道
+gui.hudglasses.CraftingPipe=HUD 合成管道
+gui.hudglasses.InvSysConPipe=HUD 物品栏系统控制管道
+gui.hudglasses.PowerJunction=HUD 电源接口
+gui.hudglasses.ProviderPipe=HUD 供应器管道
+gui.hudglasses.SatellitePipe=HUD 卫星管道
 
 gui.powerprovider.LogisticsMJPowerProvider=物流MJ能量供应器
 gui.powerprovider.LogisticsEUPowerProvider=物流EU能量供应器
@@ -533,7 +533,7 @@ gui.networkstatistics.amount=追踪数量
 gui.networkstatistics.crafting=查看当前活跃的合成任务
 gui.networkstatistics.gettasks=已获得任务
 gui.networkstatistics.add.alreadytracked=该物品已经开始追踪
-gui.networkstatistics.ItemDisplay=Page %s / %s
+gui.networkstatistics.ItemDisplay=第 %s 页 / 共 %s 页
 
 gui.settings.pipenewrenderer=使用新渲染
 gui.settings.pipevborenderer=使用VBO渲染器（实验性）

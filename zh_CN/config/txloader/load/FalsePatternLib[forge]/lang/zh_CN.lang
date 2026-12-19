@@ -1,2 +1,2 @@
-fml.configgui.tooltip.default=[default: %s]
-fml.configgui.tooltip.defaultNumeric=[range: %s ~ %s, default: %s]
+fml.configgui.tooltip.default=[默认：%s]
+fml.configgui.tooltip.defaultNumeric=[范围：%s ~ %s，默认： %s]

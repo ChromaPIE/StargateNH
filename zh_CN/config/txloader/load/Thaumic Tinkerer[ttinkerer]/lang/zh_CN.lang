@@ -36,7 +36,7 @@ ttmisc.notAbsorbing=§c关闭吸引模式
 ttmisc.absorbing=§a开启吸引模式
 ttmisc.shareTome.write=研究已写入!
 ttmisc.shareTome.notOnline=拥有这项研究的玩家当前不在线.
-ttmisc.shareTome.offlineshare=Offline share
+ttmisc.shareTome.offlineshare=离线分享
 ttmisc.shareTome.sync=已获得研究.
 ttmisc.shareTome.noAssign=未分配
 ttmisc.shareTome.playerName=绑定到%s的研究上.
@@ -101,13 +101,13 @@ item.mobAspect.name=灵魂要素
 item.mobAspect.condensed.name=稠密灵魂要素
 item.mobAspect.infused.name=注魔灵魂要素
 item.infusedSeeds.name=蕴魔种子
-item.infusedPotion.name=Potion
+item.infusedPotion.name=药水
 item.infusedPotion.Aer.name=风元药水
 item.infusedPotion.Ignis.name=火元药水
 item.infusedPotion.Terra.name=地元药水
 item.infusedPotion.Aqua.name=水元药水
 item.infusedGrain.name=蕴魔谷物
-item.mobDisplay.name=Unknown Mob
+item.mobDisplay.name=未知生物
 # KAMI ITEM NAMES
 item.kamiResource.name=神道资源
 item.ichor.name=灵液
@@ -154,12 +154,12 @@ tile.travelSlab.name=旅行者台阶
 tile.travelSlabFull.name=旅行者铺路石
 tile.travelStairs.name=旅行者楼梯
 tile.wardSlab.name=守卫者台阶
-tile.wardSlabFull.name=Paving Slab of Warding
+tile.wardSlabFull.name=守卫者铺路石台阶
 tile.infusedFarmland.name=蕴魔耕地
-tile.gaseousLight.name=Gaseous Light
-tile.gaseousShadow.name=Gaseous Shadow
-tile.infusedGrainBlock.name=Imbued Grain
-tile.nitorGas.name=Nitor Gas
+tile.gaseousLight.name=光明气
+tile.gaseousShadow.name=暗影气
+tile.infusedGrainBlock.name=蕴魔谷物
+tile.nitorGas.name=闪耀之光气体
 
 # Fire
 tile.fireWater.name=坎水之焰
@@ -656,5 +656,5 @@ ttwaila.pushingAdultType=推开:成熟体%s
 ttwaila.pushingChildType=推开:幼体%s
 
 # -- NEI
-tt.nei.category.infusedseeds=Infused Seed Drops
-tt.nei.chance=Drop Chance
+tt.nei.category.infusedseeds=蕴魔种子掉落
+tt.nei.chance=掉落概率

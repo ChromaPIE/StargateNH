@@ -37,20 +37,20 @@ item.structurelib.constructableTrigger.gui.add=添加
 item.structurelib.constructableTrigger.gui.set=替换
 item.structurelib.constructableTrigger.gui.unset=删除
 item.structurelib.constructableTrigger.gui.wipe=§4全部清空
-item.structurelib.constructableTrigger.gui.wipe.confirm=§4Sure?
-item.structurelib.constructableTrigger.gui.channels.from=§rMod: §9§o%s
-item.structurelib.constructableTrigger.gui.info=Many multiblocks support some degree of variation in their structure and a sub channel allows indication of which variant to use.\n All sub channels have a sequence of lowercase characters as key and a positive integer as value. Most known sub channels should be available as typeahead completions.\n You can also drag and drop items from NEI to set the corresponding sub channel value. These items all have a tooltip of "§oIndicates§r §ovalue§r §oX§r §ofor§r §osub§r §ochannel§r §oY§r".
+item.structurelib.constructableTrigger.gui.wipe.confirm=§4确认？
+item.structurelib.constructableTrigger.gui.channels.from=§rMod：§9§o%s
+item.structurelib.constructableTrigger.gui.info=许多多方块结构支持一定程度的变化。可以使用子信道来指定变体。\n子信道的键由小写字符组成，值取正整数。最常使用的一些子信道可通过输入提示自动补全。\n你还可以从NEI中拖拽并放置物品来设置对应的子信道值。这些物品均有“§o对应子信道值X（子信道：Y）§r”的tooltip。
 
-item.structurelib.debugConstructableTrigger.name=Debug Multiblock Structure Hologram Projector
+item.structurelib.debugConstructableTrigger.name=Debug多方块机器全息投影仪
 
-channels.structurelib.show_errors=When set, will highlight parts of the multiblock that is definitely wrong
+channels.structurelib.show_errors=设置的话，将突出显示多方块结构中一定是错误的部分
 
 structurelib.tooltip.channelvalue=§7在子频道%2$s中的对应表示值为§6%1$d
 structurelib.tooltip.indicator_dnd=拖入界面以将信道配置为本物品对应值
-structurelib.pickchannel.success=§aSet §b%s§r§a to §b%d§r
-structurelib.pickchannel.cleared=§aAll channels cleared§r
-structurelib.pickchannel.confirmwipe=§6Sneak+Middle-click again to clear all channels
-structurelib.pickchannel.nomapping=§cNo channel mapping found for this item
+structurelib.pickchannel.success=§a设置§b%s§r§a为§b%d§r
+structurelib.pickchannel.cleared=§a已清除所有频道§r
+structurelib.pickchannel.confirmwipe=§6蹲下+点击中键以清除所有频道
+structurelib.pickchannel.nomapping=§c此物品没有对应的频道映射
 
 structurelib.autoplace.built_stat=已放置 %s 个方块
 structurelib.autoplace.complete=§a此多方块机器已构造完成!
@@ -58,7 +58,7 @@ structurelib.autoplace.error.not_enabled=§c此多方块机器不支持生存模
 structurelib.autoplace.error.no_simple_block=§c建议放置 §r%s§c ,但未在库存中找到
 structurelib.autoplace.error.no_item_stack=§c建议使用 §r%s§c 放置方块,但未在库存中找到
 structurelib.autoplace.warning.no_explicit_channel=§6此结构依赖的子信道§r%s§6不存在。已使用主信道替代。
-structurelib.autoplace.missing_block=§cMissing block: %s
+structurelib.autoplace.missing_block=§c缺少方块：%s
 
 structurelib.blockhint.desc.0=帮助构建多方块机器
 structurelib.blockhint.0.name=指示方块：点数1

@@ -35,7 +35,7 @@ thaumicexploration.bread2=你饿了么?
 thaumicexploration.bread3=你好，先生
 thaumicexploration.bread4=请吃了我(French)
 
-item.thaumicexploration:discountRing.name=Ring
+item.thaumicexploration:discountRing.name=戒指
 item.thaumicexploration:discountRing:0.name=风之指环
 item.thaumicexploration:discountRing:1.name=地之指环
 item.thaumicexploration:discountRing:2.name=火之指环
@@ -58,9 +58,9 @@ potion.taintWithdrawl=腐化
 soulbrazier.invalidplayer=火盆发出抱怨并吐出了它,因为火盆拒绝为未知灵魂工作
 soulbrazier.nopower=火盆拒绝工作,因为它都快被烧干了.
 soulbrazier.noWarp=你没有需要摆脱的永久扭曲了.
-soulbrazier.norange=The brazier is too far away to create a connection to your soul.
-soulbrazier.storeWarp=Your mind clears as the brazier takes the burden of permanent warp for you.
-soulbrazier.returnWarp=You feel a splitting headache as the permanent warp in your brazier returns to you.
+soulbrazier.norange=火盆离你太远了，无法与你的灵魂建立连接。
+soulbrazier.storeWarp=随着火盆接过永久扭曲的负担，你感到意识清明。
+soulbrazier.returnWarp=随着火盆中的永久扭曲回归，你感到头痛欲裂。
 txitems.boundJar.networkInfo=网络 ID: %s
 txitems.boundJar.noNetworkInfo=没有网络
 
@@ -73,7 +73,6 @@ ttwaila.soulBrazier.active=工作中
 ttwaila.soulBrazier.notActive=不工作
 ttwaila.soulBrazier.warp=扭曲: %d
 ttwaila.soulBrazier.owner=拥有者: %s
-ttwaila.everburnUrn.fluid=Lava: %d mb
 ----Enchantment Names----
 enchantment.binding=束缚
 enchantment.nightVision=夜视
@@ -106,7 +105,7 @@ item.thaumicexploration:blankSeal:Red.name=红色空封蜡
 item.thaumicexploration:blankSeal:Dark.name=黑色空封蜡
 
 ----Chest Seals----
-item.thaumicexploration:chestSeal.name=Chest Binding Seal
+item.thaumicexploration:chestSeal.name=箱子封蜡
 item.thaumicexploration:chestSeal:Pale.name=白色箱子封蜡
 item.thaumicexploration:chestSeal:Orange.name=橙色箱子封蜡
 item.thaumicexploration:chestSeal:Magenta.name=品红色箱子封蜡
@@ -125,7 +124,7 @@ item.thaumicexploration:chestSeal:Red.name=红色箱子封蜡
 item.thaumicexploration:chestSeal:Dark.name=黑色箱子封蜡
 
 ----Jar Seals----
-item.thaumicexploration:jarSeal.name=Jar Binding Seal
+item.thaumicexploration:jarSeal.name=罐子封蜡
 item.thaumicexploration:jarSeal:Pale.name=白色罐子封蜡
 item.thaumicexploration:jarSeal:Orange.name=橙色罐子封蜡
 item.thaumicexploration:jarSeal:Magenta.name=品红色罐子封蜡
@@ -153,7 +152,7 @@ tile.thaumicexploration:trashJar.name=泯灭之罐
 tile.thaumicexploration:soulBrazier.name=灵魂火盆
 tile.boundJar.name=绑定罐子
 tile.boundChest.name=绑定箱子
-tile.thaumicexploration:floatCandle.name=Floating Candle
+tile.thaumicexploration:floatCandle.name=浮烛
 tile.thaumicexploration:floatCandle.0.name=白色浮烛
 tile.thaumicexploration:floatCandle.1.name=橙色浮烛
 tile.thaumicexploration:floatCandle.2.name=品红色浮烛
@@ -361,4 +360,4 @@ te.text.TAINTBASICS.1=有时候,神秘学变得十分糟糕.引发的奇迹变�
 te.text.TAINTBASICS.2=腐化之地能在自然界发现,但也会因糊涂的神秘使放着咒波污染淤塞太久而生成.可以通过紫色的纤维和亮紫色的茎辨别.放着不管的话,腐化之地就会一点点向外扩张卷须污染越来越多的周边地区.泥土变为粘稠,泥泞的腐化土壤同时树木和其它自然材料被纤维缓慢覆盖,变为随时可能瓦解或溶解为粘浆的不完全的硬壳包裹物.
 
 # NEI
-te.nei.replicator=Thaumic Replication
+te.nei.replicator=神秘复制

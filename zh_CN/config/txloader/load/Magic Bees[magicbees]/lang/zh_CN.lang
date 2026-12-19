@@ -89,7 +89,7 @@ wax.soul=灵魂蜜蜡
 wax.amnesic=遗忘蜜蜡
 
 #Drops
-item.drop.name=Drop
+item.drop.name=蜂蜜滴
 drop.enchanting=蕴魔液滴
 drop.intellect=智慧液滴
 drop.destabilized=不稳定液滴
@@ -103,7 +103,7 @@ pollen.unusual=罕见花粉
 pollen.phased=相位花粉
 
 #Nuggets
-item.beeNugget.name=Nugget
+item.beeNugget.name=粒
 nugget.iron=铁粒
 nugget.steel=钢粒
 nugget.copper=铜粒
@@ -125,7 +125,7 @@ propolis.magic=混沌蜂胶
 propolis.unstable=不稳定蜂胶
 
 #Misc resources
-item.miscResources.name=Resource
+item.miscResources.name=资源
 resource.fragment=卷章碎片
 resource.lump=芬芳块
 resource.fertilizer=浓缩复合物
@@ -162,10 +162,10 @@ item.frenziedFrame.name=狂热框架
 item.bloodSoakedFrame.name=浸血框架
 
 #Tooltips
-tooltip.bloodBaseFrame.desc=You feel gross touching this
-tooltip.bloodFrame.desc=Stirs Bees into a frenzy
-tooltip.FrenziedFlame.desc=MAY CHAOS TAKE THE WORLD
-tooltip.bloodFrame.cost=Uses %d LP per bee tick
+tooltip.bloodBaseFrame.desc=摸起来感觉有点恶心
+tooltip.bloodFrame.desc=激怒蜜蜂
+tooltip.FrenziedFlame.desc=愿混沌吞噬世界
+tooltip.bloodFrame.cost=消耗%d LP每蜜蜂刻
 
 #Capsules
 item.capsule.magic.name=魔力胶囊
@@ -323,7 +323,7 @@ magicbees.speciesSpidery=蜘蛛
 magicbees.speciesSpidery.description=蜘蛛蜂; 嗯.做蜘蛛蜂该做的事情.|佚名
 magicbees.speciesSmouldering=闷烧
 magicbees.speciesSmouldering.description=永恒之焰中潜伏的蜜蜂格外耀眼.|Apinomicon
-magicbees.speciesBigBad=Big Bad
+magicbees.speciesBigBad=大坏蛋
 magicbees.speciesBigBad.description="谁会怕BigBadChris?"|Pahimar的临终遗言
 magicbees.speciesTCBrainy=怒尸
 magicbees.speciesTCBrainy.description=蜂巢变得恶臭难闻,但这些家伙变得好聪明！|Apinomicon
@@ -443,7 +443,7 @@ magicbees.speciesTCHungry=饕餮
 magicbees.speciesTCHungry.description=至今人们仍然无从得知这群蜜蜂是怎么从节点中提取到纯粹的元始精华的,也无人知晓它们究竟做了什么,人们只知道,这种处理的结果是可怕的漩涡.|Apinomicon
 magicbees.speciesTCVoid=虚空
 # Description is gibberish; don't bother translating. <3
-magicbees.speciesTCVoid.description=§kNeque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit|?????
+magicbees.speciesTCVoid.description=§k无人爱苦，亦无人寻之欲之，乃因其苦……（拉丁语文本）|?????
 magicbees.speciesTCWispy=轻灵
 magicbees.speciesTCWispy.description=它们的语言支离破碎,难以理解,也许它们在和某种超自然的生物沟通?|Apinomicon
 magicbees.speciesEEMinium=铅丹
@@ -650,7 +650,7 @@ classification.botanical=花卉
 classification.botanical.description=作为那些平凡的蜜蜂的一支变种,她们似乎对于各种花有极强的亲和力.|Apinomicon
 
 tc.aspect.tempus=时间,须臾,永远
-tc.aspect.help.tempus=the flow of time
+tc.aspect.help.tempus=时间流逝
 tc.research_category.MAGICBEES=神秘养蜂学
 
 

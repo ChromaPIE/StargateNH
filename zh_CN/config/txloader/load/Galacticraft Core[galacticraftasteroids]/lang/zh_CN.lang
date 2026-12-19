@@ -11,7 +11,7 @@ item.shardTitanium.name=钛碎片
 item.shardIron.name=铁碎片
 item.rocketFinsT2.name=重型火箭鳍
 item.engineT2.name=重型火箭引擎
-item.itemBasicAsteroids.name=Resource
+item.itemBasicAsteroids.name=资源
 item.reinforcedPlateT3.name=重型装甲板
 item.grapple.name=吊钩
 item.atmosphericValve.name=气闸
@@ -28,7 +28,7 @@ item.titanium_shovel.name=钛锹
 item.titanium_sword.name=钛剑
 
 # ARMOR
-item.thermalPadding.name=Thermal Padding Piece
+item.thermalPadding.name=隔热充能头盔
 item.thermalHelm.name=隔热充能头盔
 item.thermalChestplate.name=隔热充能胸甲
 item.thermalLeggings.name=隔热充能护腿
@@ -42,11 +42,11 @@ item.titanium_boots.name=钛靴
 item.methaneCanisterPartial.name=甲烷气体罐
 item.methaneCanister.name=甲烷气体罐(满)
 item.canister.gas.name=甲烷
-item.canisterPartialLOX.name=Canister of Liquid Oxygen
+item.canisterPartialLOX.name=罐装液态氧
 item.canister.LOX.partial.name=罐装液态氧
 item.canister.LOX.full.name=罐装液态氧(满)
 item.canister.LOX.name=氧
-item.canisterPartialLN2.name=Canister of Liquid Nitrogen
+item.canisterPartialLN2.name=灌装液态氮
 item.canister.liquidNitrogen.partial.name=灌装液态氮
 item.canister.liquidNitrogen.full.name=灌装液态氮(满)
 item.canister.liquidNitrogen.name=氮
@@ -71,7 +71,7 @@ fluid.liquidargon=液态氩
 fluid.fuel=燃油
 
 # BLOCKS
-tile.asteroidsBlock.0.name=Asteroid Rock/Ore
+tile.asteroidsBlock.0.name=行星岩/矿石
 tile.asteroidsBlock.asteroid0.name=行星岩
 tile.asteroidsBlock.asteroid1.name=行星岩
 tile.asteroidsBlock.asteroid2.name=行星岩
@@ -80,14 +80,14 @@ tile.asteroidsBlock.oreIlmenite.name=钛铁矿石
 tile.asteroidsBlock.oreAluminum.name=铝矿石
 tile.beamReflector.name=能量射束反射器
 tile.beamReceiver.name=能量射束接收器
-tile.telepadFake.name=Short Range Telepad
+tile.telepadFake.name=短距离传送台
 tile.telepadShort.name=短距离传送台
 tile.walkway.name=通道
 tile.walkwayWire.name=通道
 tile.walkwayOxygenPipe.name=通道
 tile.treasureT3.name=3阶宝箱
 tile.denseIce.name=坚冰
-tile.minerBaseFull.name=Astro Miner Base
+tile.minerBaseFull.name=太空采矿机基地
 tile.minerBase.name=太空采矿机基地方块
 
 # GUI
@@ -147,8 +147,8 @@ schematic.astroMiner.name=太空采矿机
 entity.GalacticraftMars.SmallAsteroidGC.name=小行星
 entity.GalacticraftMars.GrappleHookGC.name=抓钩
 entity.GalacticraftMars.Tier3RocketGC.name=3阶火箭
-entity.GalacticraftMars.EntryPodAsteroids.name=Entry Pod
-entity.GalacticraftMars.AstroMiner.name=Astro Miner
+entity.GalacticraftMars.EntryPodAsteroids.name=登陆舱
+entity.GalacticraftMars.AstroMiner.name=太空采矿机
 
 # CONTAINERS
 container.shortRangeTelepad.name=短程传送平台

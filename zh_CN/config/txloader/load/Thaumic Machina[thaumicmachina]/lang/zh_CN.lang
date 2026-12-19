@@ -6,24 +6,24 @@ item.nodeAugmentation.name=节点强化装置
 item.wandAugmentationCore.name=法杖强化核心
 
 # Augments
-tm.tooltip.augments_installed=Augmentations installed:
-tm.tooltip.augmented=Augmented
-tm.tooltip.hold_control=Hold [CTRL]
-tm.augmentation.charge_buffer=Charge Buffer
-tm.augmentation.contact_discharge=Contact Discharge
-tm.augmentation.taint_capping=Taint Capping
-tm.augmentation.tainted_core=Tainted Core
-tm.augmentation.vis_channel=Vis Channel
+tm.tooltip.augments_installed=已安装法杖强化：
+tm.tooltip.augmented=法杖强化
+tm.tooltip.hold_control=按住 [Ctrl]
+tm.augmentation.charge_buffer=魔子缓存
+tm.augmentation.contact_discharge=接触放能
+tm.augmentation.taint_capping=腐化杖端
+tm.augmentation.tainted_core=腐化核心
+tm.augmentation.vis_channel=Vis隧道
 
 # Commands
 tm.command.thaumicmachina.usage=/thaumicmachina <help|wandaugmentation> ...
-tm.command.thaumicmachina.hint_alias=You can also use /tm in place of /thaumimachina.
-tm.command.thaumicmachina.command_list=Commands:
-tm.command.thaumicmachina.wandaugmentation.usage=/thaumicmachina wandaugmentation <add|remove|reset> <augmentation name>
-tm.command.thaumicmachina.error.no_wand_held=Player must be holding their wand in their hand.
-tm.command.thaumicmachina.error.unknown_augment=That augmentation does not exist
-tm.command.thaumicmachina.error.is_present=The held wand already has that augmentation installed.
-tm.command.thaumicmachina.error.is_absent=The held wand does not have that augmentation installed.
+tm.command.thaumicmachina.hint_alias=可使用 /tm 替代 /thaumimachina。
+tm.command.thaumicmachina.command_list=指令：
+tm.command.thaumicmachina.wandaugmentation.usage=/thaumicmachina wandaugmentation <add|remove|reset> <强化名称>
+tm.command.thaumicmachina.error.no_wand_held=玩家必须手持法杖。
+tm.command.thaumicmachina.error.unknown_augment=强化不存在
+tm.command.thaumicmachina.error.is_present=所持法杖已安装该强化。
+tm.command.thaumicmachina.error.is_absent=所持法杖未安装该强化。
 
 # Creative tab
 itemGroup.thaumicMachina=神秘力学
@@ -113,7 +113,7 @@ tm.research.page.WAND_AUGMENTATION_CHARGE_BUFFER.1=对法杖存储实际方式�
 tm.research.name.WAND_AUGMENTATION_VIS_CHANNEL=法杖强化: Vis隧道
 tm.research.desc.WAND_AUGMENTATION_VIS_CHANNEL=条条大路通罗马
 tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.1=你以前对法杖的使用让你知道,你能通过升级多种物品来降低使用法杖时的vis消耗,这些升级包括但不限于,杖端和你自己的魔法袍.你花了很多时间思考这个问题,终于了发现另一种降低消耗的方法.通过在法杖核心添加特殊的vis通道,你可以有效降低法杖使用时的消耗.<BR>将这个强化应用到法杖将使法杖减少10%的vis消耗.但同时增加5%的不稳定性.
-tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=Applying this Augment to a wand will lower its caps' vis costs by an additional 10% of their existing costs. For example, thaumium caps normally have a 90% vis cost modifier; with this Augment, that becomes 81%. Any additional reductions from robes, baubles, or being a scepter will be applied after this effect as normal.
+tm.research.page.WAND_AUGMENTATION_VIS_CHANNEL.3=在法杖上安装此强化后，杖端的vis消耗将在基础上乘以90%。例如，神秘杖端的vis消耗倍率为90%，安装此强化后将变为81%。来自装备、饰品和权杖的额外vis减免会在此效果之后正常计算。
 
 # Wand Augmentation: Tainted Core
 tm.research.name.WAND_AUGMENTATION_TAINTED_CORE=法杖强化: 腐化核心

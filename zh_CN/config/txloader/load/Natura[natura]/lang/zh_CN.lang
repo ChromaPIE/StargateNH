@@ -45,7 +45,7 @@ block.blue.berryBush.name=蓝莓灌木
 block.black.berryBush.name=黑莓灌木
 block.geo.berryBush.name=桑葚灌木
 
-tile.netherBerrybush.name=Nether Berry Bush
+tile.netherBerrybush.name=下界浆果灌木
 block.bush.berry.blight.name=枯萎莓灌木
 block.bush.berry.dusk.name=黄昏莓灌木
 block.bush.berry.sky.name=天莓灌木
@@ -286,7 +286,7 @@ item.impmeat.cooked.name=鞣质恶魔皮
 
 tile.GrassBlock.name=草地
 block.soil.grass.name=修饰草地
-block.soil.grass.desc=Mobs cannot Spawn on this Block
+block.soil.grass.desc=生物不会在这个方块上生成
 block.soil.bluegrass.name=蓝色草地
 block.soil.autumngrass.name=秋光草地
 tile.GrassSlab.name=草地台阶

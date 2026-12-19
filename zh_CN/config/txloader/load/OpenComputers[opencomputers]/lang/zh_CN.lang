@@ -41,7 +41,8 @@ tile.oc.screen3.name=T3显示屏
 tile.oc.rack.name=机架
 tile.oc.switch.name=§c交换机§7
 tile.oc.transposer.name=转运器
-tile.oc.transposer.tooltip=Transfers up to %s L/s
+tile.oc.transposer.tooltip=传输速率最高为 %s L/s
+tile.oc.transposer.name.tier=%s (%s)
 tile.oc.waypoint.name=路径点
 
 # Items
@@ -144,7 +145,7 @@ item.oc.UpgradeContainerUpgrade0.name=T1升级组件插槽
 item.oc.UpgradeContainerUpgrade1.name=T2升级组件插槽
 item.oc.UpgradeContainerUpgrade2.name=T3升级组件插槽
 item.oc.UpgradeCrafting.name=合成升级
-item.oc.UpgradeArcaneCrafting.name=Arcane Crafting Upgrade
+item.oc.UpgradeArcaneCrafting.name=奥术合成升级
 item.oc.UpgradeDatabase0.name=T1数据库升级
 item.oc.UpgradeDatabase1.name=T2数据库升级
 item.oc.UpgradeDatabase2.name=T3数据库升级
@@ -250,17 +251,17 @@ oc:gui.Rack.Right=右面
 oc:gui.Rack.Enabled=启用
 oc:gui.Rack.Disabled=禁用
 oc:gui.Rack.RelayModeTooltip=中继模式
-oc:gui.Rack.OrientationTooltip=Note: If facing the front[nl]of the Rack, the right[nl]side of the Rack is to[nl]your left.
+oc:gui.Rack.OrientationTooltip=注意：[nl]如果面向机架的正面，[nl]则机架的右侧在你的左侧。
 oc:gui.Rack.Top=顶面
 oc:gui.Switch.PacketsPerCycle=数据包 / 周期
 oc:gui.Switch.QueueSize=队列长度
 oc:gui.Switch.TransferRate=转发周期率
 oc:gui.Terminal.InvalidKey=键无效，可能有其他终端绑定到了此服务器。
 oc:gui.Terminal.OutOfRange=无信号。
-oc:gui.InputBuffer.TooManyFiles=File count exceeds the maximum of %s.
-oc:gui.InputBuffer.TooFrequentFiles=File upload frequency exceeds the maximum of %s files per second.
-oc:gui.InputBuffer.FileTooLarge=File size exceeds the maximum of %s bytes.
-oc:gui.InputBuffer.FileNameTooLong=File name length exceeds the maximum of %s characters.
+oc:gui.InputBuffer.TooManyFiles=已达最大文件数%s。
+oc:gui.InputBuffer.TooFrequentFiles=文件上传频率超过了每秒%s个文件的上限。
+oc:gui.InputBuffer.FileTooLarge=文件大小超过了%s字节的上限。
+oc:gui.InputBuffer.FileNameTooLong=文件名长度超过了%s字符的上限。
 
 # Containers
 oc:container.AccessPoint=无线接入点
