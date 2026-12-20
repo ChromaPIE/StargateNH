@@ -706,7 +706,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZQ.desc=什么？你的桶又满了？ 
 
 # Quest: Obzinite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZg.name=§3§l耐酸铝
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZg.desc=又到了升级的时候。你可以在冶炼炉中熔合钢、锌和黑曜石得到锌曜钢。锌曜钢制作的镐可以在下界开采阿迪特矿石。%n%n剩下来的锌曜钢，就以熔融状态继续留在冶炼炉中，你还需要用它来制作工具装配台。冶炼炉中需要有16个锭，才能制造2块大板。%n%n[note]稍后，在LV阶段，你可以用搅拌机获得更高的产率。[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZg.desc=又到了升级的时候。你可以在冶炼炉中熔合钢、锌和黑曜石得到曜锌钢。曜锌钢制作的镐可以在下界开采熔焱矿石。%n%n剩下来的曜锌钢，就以熔融状态继续留在冶炼炉中，你还需要用它来制作工具装配台。冶炼炉中需要有16个锭，才能制造2块大板。%n%n[note]稍后，在LV阶段，你可以用搅拌机获得更高的产率。[/note]
 
 # Quest: Reinforced X? Unbreakable
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAEZw.name=§3§l强化X？牢不可破!
@@ -5410,8 +5410,8 @@ betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.name=秘晶浆果
 betterquesting.quest.J04fEo0DTReAF9BJlQZ9RA.desc=没那么蓝的蓝莓。秘晶矿莓！
 
 # Quest: Ardite Berries
-betterquesting.quest.JTmxoCTLTG2QXt6LoJhsBA.name=阿迪特浆果
-betterquesting.quest.JTmxoCTLTG2QXt6LoJhsBA.desc=阿迪特矿莓！
+betterquesting.quest.JTmxoCTLTG2QXt6LoJhsBA.name=熔焱浆果
+betterquesting.quest.JTmxoCTLTG2QXt6LoJhsBA.desc=熔焱矿莓！
 
 # Quest: Weeds
 betterquesting.quest.JcFOAl5pTtKNnMY61dFV_w.name=杂草
@@ -7256,7 +7256,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAIFQ.desc=有了真空冷冻机之后,你
 
 # Quest: Playing With the Big Boys, Chemically
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.name=大男孩,咱们来玩玩化工吧
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金冶炼炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 脱氧钢机械方块%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAJXQ.desc=该设施将为你处理稍后需要的某些化学配方。比如火箭燃料。 注意，只有达到配方所需化工厂等级才能运行相应配方。%n%n而且化工厂需要大量资源，开始采矿吧！ 某些配方需要催化剂，将它们放在催化剂仓内。 催化剂消耗耐久，包括看起来没有耐久的。%n%n[note]碳化硅可在搅拌机中获得，不一定需要合金冶炼炉。[/note]%n%n可用的固体外壳：（决定化工厂可运行的配方等级）%n1 强化青铜机械方块%n2 坚固钢制机器外壳%n3 强化铝机械方块%n4 洁净不锈钢机械方块%n5 加强钛机械方块%n6 强化钨钢机械方块%n7 强化劳伦姆合金机械方块%n8 强化博特姆合金机械方块%n%n可用的机械方块：（决定仓室/总线的等级上限）%nULV-UHV机械方块（UHV即可解锁所有仓室/总线）%n%n可用的管道方块：（从2并行，100%%催化剂消耗几率开始，每级管道方块提升+2并行，-20%%催化剂消耗几率）%n青铜%n钢%n钛%n钨钢%n%n从白铜线圈到永恒线圈，所有等级线圈都可用。每个等级提速+50%%，初始速度（白铜线圈）为50%%。%n%n[note]另外：使用觉醒龙及以上等级的线圈+钨钢管道方块，不会消耗催化剂耐久。[/note]%n%n[note]中文wiki 埃克森美孚化工厂：  §1§n[url]https://gtnh.huijiwiki.com/p/182[/url]§r[/note]
 
 # Quest: Better Glass Upgrade, EV Glass
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAJ_A.name=§8§l更好的玻璃，升级：EV玻璃

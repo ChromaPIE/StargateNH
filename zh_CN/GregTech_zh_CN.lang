@@ -624,7 +624,7 @@ languagefile {
     S:Material.garnierite=硅镁镍矿
     S:Material.gas=炼油气
     S:Material.gasoline=汽油
-    S:Material.geikielite=Geikielite
+    S:Material.geikielite=镁钛矿
     S:Material.germanium=Germanium
     S:Material.glass=玻璃
     S:Material.glauconite=海绿石
@@ -704,7 +704,7 @@ languagefile {
     S:Material.hexafluorosilicicacid.ChemicalFormula=H₂SiF₆
     S:Material.hexanite=Hexanite
     S:Material.hg1223=HG-1223
-    S:Material.hibonite=Hibonite
+    S:Material.hibonite=黑铝钙石
     S:Material.highdurabilitycompoundsteel=高耐久性复合钢
     S:Material.highoctanegasoline=高辛烷值汽油
     S:Material.hikarium=光素
@@ -1665,7 +1665,7 @@ languagefile {
     S:Material.tiberium.ChemicalFormula=Tr
     S:Material.tin=锡
     S:Material.tinalloy=锡铁合金
-    S:Material.titanite=Titanite
+    S:Material.titanite=榍石
     S:Material.titanium=钛
     S:Material.titaniumonabariumdecacoppereikosaoxid=HV超导基
     S:Material.titaniumtetrachloride=四氯化钛
@@ -1820,7 +1820,7 @@ languagefile {
     S:Material.zirconiumtetrachloridesolution=四氯化锆溶液
     S:Material.zirconiumtetrachloridesolution.ChemicalFormula=ZrCl₄
     S:Material.zirconiumtetrafluoride=Zirconium Tetrafluoride
-    S:Material.zirconolite=Zirconolite
+    S:Material.zirconolite=钙钛锆石
     S:Material.zircophyllite=Zircophyllite
     S:Material.zirkelite=Zirkelite
     S:Material.zn-thalloy=锌钍合金

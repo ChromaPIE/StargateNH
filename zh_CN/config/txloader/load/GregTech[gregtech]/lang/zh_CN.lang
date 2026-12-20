@@ -1191,7 +1191,7 @@ gt.laserplate.name=激光防护板
 gt.laserplatingtooltip=为承受极端温度而设计
 
 # Tooltip info of tile-entities
-gt.tileentity.eup_in=输入电压：§a%d（%s§a）§7
+gt.tileentity.eup_in=输入电压：%s
 gt.tileentity.eup_out=输出电压：§a%d（%s§a）§7
 gt.tileentity.amperage=电流：%s 
 gt.tileentity.throughput=Throughput: %s
@@ -1722,7 +1722,7 @@ gtpp.material.Zircon=锆石
 gtpp.material.Zirconium=锆
 gtpp.material.ZirconiumCarbide=碳化锆
 gtpp.material.ZirconiumTetrafluoride=四氟化锆
-gtpp.material.Zirconolite=钛锆酸钙
+gtpp.material.Zirconolite=钙钛锆石
 gtpp.material.Zircophyllite=锆星叶石
 gtpp.material.Zirkelite=钛锆钍矿
 gtpp.material.ZrCl4=氯化锆
@@ -9848,10 +9848,10 @@ gt.blockcasings.13.name=维度注入外壳
 gt.blockcasings.14.name=维度桥接器
 gt.blockcasings.15.name=超导线圈方块
 
-gt.blockcasings2.0.name=脱氧钢机械方块
+gt.blockcasings2.0.name=坚固钢制机器外壳
 gt.blockcasings2.1.name=防冻机械方块
-gt.blockcasings2.2.name=青铜齿轮箱机械方块
-gt.blockcasings2.3.name=钢齿轮箱机械方块
+gt.blockcasings2.2.name=青铜齿轮箱外壳
+gt.blockcasings2.3.name=钢齿轮箱外壳
 gt.blockcasings2.4.name=钛齿轮箱外壳
 gt.blockcasings2.5.name=装配线方块
 gt.blockcasings2.6.name=处理器机器外壳

@@ -41,7 +41,7 @@ date: 2026-05-23
 - 29 个 <ItemLink id="chisel:hempcrete" />（任意颜色）<ItemImage id="chisel:hempcrete" />
 - 28 个 <ItemLink id="gregtech:gt.blockframes:32" /> <ItemImage id="gregtech:gt.blockframes:32" />
 - 20-26 个 <ItemLink id="gregtech:gt.blockcasings2" /> <ItemImage id="gregtech:gt.blockcasings2" />
-- 1+ 个输入总线（任意脱氧钢机械方块） <ItemImage id="gregtech:gt.blockmachines:70" />
+- 1+ 个输入总线（任意坚固钢制机器外壳） <ItemImage id="gregtech:gt.blockmachines:70" />
 
 ### 共墙
 多台机器可以共用同一个 <Color id="BLUE">无人机下行模块</Color> 而不会互相冲突；它们在供电控制与监控界面中依然会分别显示。

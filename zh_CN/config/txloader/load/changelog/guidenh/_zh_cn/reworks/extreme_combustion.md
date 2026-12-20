@@ -25,7 +25,7 @@ date: 2026-05-27
 > 这台多方块这次只改了结构，核心机制与旧版保持一致
 
 ## 搭建
-<Color id="GREEN">ECE</Color> 没有分级结构部件。维护仓和消声仓可以替换任意一块 <Color id="GREEN">强化钨钢机械方块</Color>，但不能紧贴齿轮箱机械方块。输入仓则必须替换那些 <Color id="GREEN">紧贴齿轮箱机械方块</Color> 的钨钢涡轮机械方块。为了同时输入全部流体，四联输入仓会比较好用。动力仓固定在结构右侧中央、与控制器相对的位置，而且不能超过 4A。极限引擎进气机械方块上方还必须留空，只能是空气。使用 <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> 可以查看或搭建结构。
+<Color id="GREEN">ECE</Color> 没有分级结构部件。维护仓和消声仓可以替换任意一块 <Color id="GREEN">强化钨钢机械方块</Color>，但不能紧贴齿轮箱外壳。输入仓则必须替换那些 <Color id="GREEN">紧贴齿轮箱外壳</Color> 的钨钢涡轮机械方块。为了同时输入全部流体，四联输入仓会比较好用。动力仓固定在结构右侧中央、与控制器相对的位置，而且不能超过 4A。极限引擎进气机械方块上方还必须留空，只能是空气。使用 <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> 可以查看或搭建结构。
 
 ### 需要：
 - 1 个 <ItemLink id="gregtech:gt.blockmachines:15534"/><ItemImage id="gregtech:gt.blockmachines:15534"/>

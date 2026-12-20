@@ -40,10 +40,10 @@ ggfab.tt.advassline.structure.energy_location=任意第四层机械方块
 ggfab.tt.advassline.structure.layer1_side_casing=任意第一片侧面机械方块
 ggfab.tt.advassline.structure.input_bus_location=每片的底面中心
 ggfab.tt.advassline.structure.output_bus_location=任意最后一片的第一层机械方块
-ggfab.tt.advassline.structure.layer4=§f第四层：§7空，脱氧钢机械方块，空
+ggfab.tt.advassline.structure.layer4=§f第四层：§7空，坚固钢制机器外壳，空
 ggfab.tt.advassline.structure.layer3=§f第三层：§7格栅机械方块，装配线外壳，格栅机械方块
 ggfab.tt.advassline.structure.layer2=§f第二层：§7任意等级玻璃，装配线方块，任意等级玻璃
-ggfab.tt.advassline.structure.layer1=§f第一层：§7脱氧钢机械方块，输入总线，脱氧钢机械方块
+ggfab.tt.advassline.structure.layer1=§f第一层：§7坚固钢制机器外壳，输入总线，坚固钢制机器外壳
 ggfab.tt.advassline.structure.footer=最大16片，每片允许配方中多一项输入
 
 # Multiblocks

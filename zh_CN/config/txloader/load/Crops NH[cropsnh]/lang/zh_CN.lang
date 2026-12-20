@@ -621,7 +621,7 @@ cropsnh_crops.purpleGlowshroom=紫色荧光菇
 cropsnh_crops.thornvine=荊藤
 # Ore Berries
 cropsnh_crops.aluminiumOreBerry=铝矿莓
-cropsnh_crops.arditeOreBerry=阿迪特矿莓
+cropsnh_crops.arditeOreBerry=熔焱矿莓
 cropsnh_crops.cobaltOreBerry=钴矿莓
 cropsnh_crops.copperOreBerry=铜矿莓
 cropsnh_crops.essenceOreBerry=精华莓
@@ -734,7 +734,7 @@ cropsnh_growthReq.subSoil.ruby=需要在其下方放置红宝石才能生长
 cropsnh_growthReq.subSoil.knightmetal=需要在其下方放置骑士金属块才能生长
 cropsnh_growthReq.subSoil.steeleaf=需要在其下方放置钢叶块才能生长
 cropsnh_growthReq.subSoil.cobalt=需要在其下方放置钴才能生长
-cropsnh_growthReq.subSoil.ardite=需要在其下方放置阿迪特才能生长
+cropsnh_growthReq.subSoil.ardite=需要在其下方放置熔焱块才能生长
 # Magic Ore Growth Requirements
 cropsnh_growthReq.subSoil.void=需要在其下方放置虚空金属块才能生长
 cropsnh_growthReq.subSoil.thaumium=需要在其下方放置神秘方块才能生长
