@@ -145,7 +145,7 @@ languagefile {
     S:Material.batteryalloy=电池合金
     S:Material.bauxite=铝土矿
     S:Material.bauxiteslag=铝土矿渣
-    S:Material.bauxiteslurry=铝土泥浆
+    S:Material.bauxiteslurry=铝土矿浆
     S:Material.bedrockium=基岩素
     S:Material.bentonite=膨润土
     S:Material.benzene=苯
@@ -358,8 +358,8 @@ languagefile {
     S:Material.cupronickel=白铜
     S:Material.curium=Curium
     S:Material.cyanite=蓝晶石
-    S:Material.cyanoaceticacid=Cyanoacetic Acid
-    S:Material.cyanoacrylatepolymer=Cyanoacrylate Polymer
+    S:Material.cyanoaceticacid=氰乙酸
+    S:Material.cyanoacrylatepolymer=氰基丙烯酸酯聚合物
     S:Material.cyclopentadiene=环戊二烯
     S:Material.cyclopentadiene.ChemicalFormula=C₅H₆
     S:Material.dalisenite=大力神合金
@@ -500,8 +500,8 @@ languagefile {
     S:Material.ethenone=乙烯酮
     S:Material.ether=乙醚
     S:Material.ether.ChemicalFormula=CH₃CH₂OCH₂CH₃
-    S:Material.ethylcyanoacetate=Ethyl Cyanoacetate
-    S:Material.ethylcyanoacrylatesuperglue=Ethyl Cyanoacrylate (Super Glue)
+    S:Material.ethylcyanoacetate=氰基丙烯酸乙酯
+    S:Material.ethylcyanoacrylatesuperglue=氰基丙烯酸乙酯（强力胶水）
     S:Material.ethylene=乙烯
     S:Material.ethyleneglycol=乙二醇
     S:Material.ethyleneoxide=环氧乙烷
@@ -684,7 +684,7 @@ languagefile {
     S:Material.hastelloyn=Hastelloy-N
     S:Material.hastelloyw=Hastelloy-W
     S:Material.hastelloyx=Hastelloy-X
-    S:Material.headedbauxiteslurry=热铝土泥浆
+    S:Material.headedbauxiteslurry=加热铝土矿浆
     S:Material.heavyfuel=重燃油
     S:Material.heavynaquadahfuel=重质硅岩燃料
     S:Material.heavynaquadahfuel.ChemicalFormula=Still needs processing
@@ -1219,7 +1219,7 @@ languagefile {
     S:Material.plutoniumoxide-uraniummixture=氧化钚-铀混合物
     S:Material.poisonousslurry=Poisonous Slurry
     S:Material.pollucite=铯榴石
-    S:Material.pollution=Pollution
+    S:Material.pollution=污染物
     S:Material.polonium=Polonium
     S:Material.polyaluminiumchloride=聚氯化铝
     S:Material.polybenzimidazole=聚苯并咪唑
