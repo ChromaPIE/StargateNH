@@ -3761,7 +3761,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKYg.desc=想要制造三钛,首先需要
 
 # Quest: Wasn't This Only Found in the Center of Neutron Stars?
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.name=这不是只有中子星核心才有的吗?
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子锭，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子粉贫瘠矿的星球，处理获得中子粉。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座工业高炉或者炽焱高炉。当然你多起几台，或者升级到放热壁炉都行。
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbQ.desc=UV阶段你需要用到中子锭，T7火箭也是，所以来做点吧。%n%n首先寻找拥有中子粉贫瘠矿的星球，处理获得中子粉。然后将其与氦等离子体混合制成粗制中子素粉。你需要一台炉温9000K且功率491,520EU/t的高炉，而且此配方会消耗大量的时间和电力，你最好另起一座工业高炉或者火神煅炉。当然你多起几台，或者升级到放热壁炉都行。
 
 # Quest: Data Bank
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKbw.name=数据库
@@ -4103,7 +4103,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKOg.desc=记得每小时休息一次(lol
 
 # Quest: UHV Superconductors (2,097,152 EU/t)
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.name=UHV超导(2,097,152 EU/t)
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=在这之上还有UEV、UIV、UMV、UXV和MAX的导线.UEV、UIV、UMV甚至也还有超导线. 你可以选用UHV超导线,也可以使用超便宜的材料并承受一些损耗来输送电力. 同时也有其他选择,比如AE的EU-P2P或者现场供电.%n%n什么,UHV超导线? 你不是已经做了吗?%n%n别忘了电力高炉基于功率等级的炉温调节特性.所以你可以用通流琥珀金线圈配合UV级供能(达到10501K炉温),处理UHV超导基. 但火山高炉就做不到这一点.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKPQ.desc=在这之上还有UEV、UIV、UMV、UXV和MAX的导线.UEV、UIV、UMV甚至也还有超导线. 你可以选用UHV超导线,也可以使用超便宜的材料并承受一些损耗来输送电力. 同时也有其他选择,比如AE的EU-P2P或者现场供电.%n%n什么,UHV超导线? 你不是已经做了吗?%n%n别忘了电力高炉基于功率等级的炉温调节特性.所以你可以用通流琥珀金线圈配合UV级供能(达到10501K炉温),处理UHV超导基. 但火神煅炉就做不到这一点.
 
 # Quest: UHV Field Generator
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKQA.name=力场发生器（UHV）
@@ -7597,7 +7597,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAH8w.desc=我好冷啊...想要正常使�
 
 # Quest: Hephaestus' EBF
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.name=上帝的锻造台
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=火山高炉能以难以置信的速度处理物品. 想要正常使用这台机器,你需要给它持续供应烈焰之炽焱,还得配上好的线圈.%n%n[note]这台多方块机器可以在IV阶段制造,但需要两个ZPM电路板.[/note]%n%n译者注:火山高炉没有电压等级带来的额外炉温奖励,其余机制和电力高炉一致.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9A.desc=火神煅炉能以难以置信的速度处理物品. 想要正常使用这台机器,你需要给它持续供应烈焰之炽焱,还得配上好的线圈.%n%n[note]这台多方块机器可以在IV阶段制造,但需要两个ZPM电路板.[/note]%n%n译者注:火山高炉没有电压等级带来的额外炉温奖励,其余机制和电力高炉一致.
 
 # Quest: Spools and Spools
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAH9Q.name=绕了一圈又一圈
@@ -14426,7 +14426,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAARg.desc=你几乎完成它了!只需要
 
 # Quest: EBF-Time
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.name=§2§l工业高炉时代
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个工业高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“魔法学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在工业高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则工业高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的工业高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n工业高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的工业高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于炽焱高炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 工业高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAATQ.desc=为了得到铝锭，你需要一个工业高炉。这是通向胜利的另一重要步骤。让我们开始吧。%n%n制作加热线圈所需的云母可能会有些棘手，但一阶线圈有一个不需要云母的替代配方。%n%n为了不被镍卡住，查看“魔法学徒”任务栏的“镍的来源”任务。%n%n为了处理最初的这些配方，你需要两个LV级能源仓，接收至少4A的LV电流。这机器是一台电能大胃袋，所以你需要做好准备：%n%n1. 如同tooltip中显示的那样，线缆有一定的能量损耗。尽量让发电靠近用电。未绝缘的导线损失能量高于绝缘版本。用管道将蒸汽或燃料运送到能量输入附近。%n2. 如果高炉需要维护，每个维护问题都会损失效率并导致完成配方需要更多能量。能量消耗的公式是1/(1-0.1x)，其中x是维护问题个数。%n%n如果运行过程中能量耗尽，高炉将销毁正在运行的配方输入！%n%n对于有流体产物的配方，你需要在工业高炉控制器的GUI中启用销毁过量流体，或者添加一个输出仓。否则工业高炉将无法启动。%n%n启动之前，别忘了修复所有的维护问题，并在需要时放入正确的编程电路。%n%n如果你需要一台完美的工业高炉，你可以添加更多的输入仓，在其中存储不同的流体。%n%n工业高炉还会根据电压调整炉温，从MV开始，每提升一个电压等级，实际炉温将提高100K（LV则会降低100K）。虽然目前你只能制造LV能源仓，但同时安装两个LV能源仓即可将高炉超频到MV，从而避免降低100K的惩罚，并且初始炉温可以达到1801K。%n%n随着游戏的进程，你的工业高炉不断升级，你就可以获得更多的炉温奖励。两个MV能源仓（超频到HV）可以增加100K，两个HV能源仓（超频到EV）可以增加200K……线圈本身只决定基础炉温。这种炉温调整不适用于火神煅炉。%n%n如果污染变得非常严重，请查看GT++的污染清理机，或者升级你的消声仓。%n%n[note]如需了解更多实用信息，请在“多方块结构”章节查看此任务，或是访问 GuideNH 内的 EBF 页面。%n中文wiki 工业高炉：  §1§n[url]https://gtnh.huijiwiki.com/p/117[/url]§r[/note]
 
 # Quest: A Quite Different Storage
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAdw.name=§3§l完全不同的存储
