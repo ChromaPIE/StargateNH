@@ -262,7 +262,7 @@ languagefile {
     S:Material.ceriumoxalate=草酸铈
     S:Material.ceriumoxalate.ChemicalFormula=Ce₂(C₂O₄)₃
     S:Material.certusquartz=刻定石英
-    S:Material.ceruclase=暗影秘银
+    S:Material.ceruclase=霜蓝石
     S:Material.chalcopyrite=黄铜矿
     S:Material.charcoal=木炭
     S:Material.charcoalbyproducts=木炭副产
@@ -1262,7 +1262,7 @@ languagefile {
     S:Material.praseodymiumoreconcentrate.ChemicalFormula=Pr
     S:Material.prasiolite=堇云石
     S:Material.preactivatedcarbon=预活化碳
-    S:Material.preciousmetalsalloy=稀有金属合金
+    S:Material.preciousmetalsalloy=贵金属合金
     S:Material.primitive=原始
     S:Material.primordialmatter=流体本源物质
     S:Material.prismarine=海晶石
