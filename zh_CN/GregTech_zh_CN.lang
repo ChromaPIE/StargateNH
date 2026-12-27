@@ -924,9 +924,9 @@ languagefile {
     S:Material.manyullyn=斫星
     S:Material.mar-ce-m200steel=MAR-Ce-M200特种钢
     S:Material.mar-m200steel=MAR-M200钢
-    S:Material.maragingsteel250=Maraging Steel 250
-    S:Material.maragingsteel300=Maraging Steel 300
-    S:Material.maragingsteel350=Maraging Steel 350
+    S:Material.maragingsteel250=马氏体时效钢250
+    S:Material.maragingsteel300=马氏体时效钢300
+    S:Material.maragingsteel350=马氏体时效钢350
     S:Material.marble=大理石
     S:Material.massicot=铅黄
     S:Material.master=大师
@@ -1814,7 +1814,7 @@ languagefile {
     S:Material.zirconia.ChemicalFormula=ZrO₂
     S:Material.zirconium=锆
     S:Material.zirconium.ChemicalFormula=Zr
-    S:Material.zirconiumcarbide=Zirconium Carbide
+    S:Material.zirconiumcarbide=碳化锆
     S:Material.zirconiumtetrachloride=四氯化锆
     S:Material.zirconiumtetrachloride.ChemicalFormula=ZrCl₄
     S:Material.zirconiumtetrachloridesolution=四氯化锆溶液
