@@ -562,7 +562,7 @@ languagefile {
     S:Material.flerovium_gt5u=
     S:Material.flint=燧石
     S:Material.flocculationwasteliquid=絮凝废液
-    S:Material.florencite=Florencite
+    S:Material.florencite=磷钐铝石
     S:Material.fluix=伏流
     S:Material.fluor-buergerite=氟铁电气石
     S:Material.fluor-buergerite.ChemicalFormula=NaFe₃Al₆(Si₆O₁₈)(BO₃)₃O₃F
@@ -757,7 +757,7 @@ languagefile {
     S:Material.inconel625=Inconel-625
     S:Material.inconel690=Inconel-690
     S:Material.inconel792=Inconel-792
-    S:Material.indalloy140=Indalloy 140
+    S:Material.indalloy140=Indalloy 140合金
     S:Material.indium=铟
     S:Material.indiumgalliumphosphide=磷化铟镓
     S:Material.indiumphosphate=磷酸铟
@@ -816,7 +816,7 @@ languagefile {
     S:Material.krypton=氪
     S:Material.krypton.ChemicalFormula=Kr
     S:Material.kyanite=蓝晶石
-    S:Material.lafiumcompound=Lafium Compound
+    S:Material.lafiumcompound=雷夫化合物
     S:Material.lafossaite=Lafossaite
     S:Material.lanthanitece=Lanthanite (Ce)
     S:Material.lanthanitela=Lanthanite (La)
@@ -1193,7 +1193,7 @@ languagefile {
     S:Material.phthalicanhydride=Phthalic Anhydride
     S:Material.pigiron=生铁
     S:Material.piko=Piko
-    S:Material.pikyonium64b=Pikyonium 64B
+    S:Material.pikyonium64b=皮奇合金64B
     S:Material.pitchblende=沥青铀矿
     S:Material.plagioclase=Plagioclase
     S:Material.plastic=聚乙烯
@@ -1763,7 +1763,7 @@ languagefile {
     S:Material.wasteliquid=废液
     S:Material.wasteliquid.ChemicalFormula=????
     S:Material.water=水
-    S:Material.watertightsteel=Watertight Steel
+    S:Material.watertightsteel=水密钢
     S:Material.weedex9000=草立净-9000
     S:Material.wetrareearthoxides=湿稀土氧化物
     S:Material.wetrareearthoxides.ChemicalFormula=SmLaCe??

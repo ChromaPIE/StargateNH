@@ -9616,7 +9616,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhg.desc=将煤焦油和硫酸混合以�
 
 # Quest: Serious Upgrades
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.name=重大升级
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得'嘿,这个紫色的东西还不错,为什么不做绿色的呢?',好吧,首先,你可能需要专业协助. 其次,你需要进入ZPM阶段才能制造所需的机械方块,完毕. 一台ZPM的合金冶炼炉是制作部件必不可少的机器,所以等你制造出ZPM能源仓再来吧.%n%n你可能可以自行解决大部分问题,但请记住,某些材料需要在合金冶炼炉中才能制成,固化,打粉,然后作为另一配方的原料重新投入合金冶炼炉中. 比如: 路菲恩化合物需要的哈斯特洛依合金-N, 以及铼和镝.%n%n铼是由非标合金冶炼炉配方制出的,而镝需要稀土(III)或前往废土世界才能制得. 你还需要稀土(II)或稀土(III)中的镱或者再次前往废土世界.[warn]矿脉可能非常难找, 因为它非常稀有.[/warn]你也可以试试通过GT++的研磨机和浮选机从铁铝榴石矿石中提取镱.%n%n玩得开心!%n%n[note]几乎可以肯定,你将需要的比任务要求的多,但一如既往,确切的数量取决于你的仓室/总线数量.[/note]
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAKhw.desc=如果你觉得'嘿,这个紫色的东西还不错,为什么不做绿色的呢?',好吧,首先,你可能需要专业协助. 其次,你需要进入ZPM阶段才能制造所需的机械方块,完毕. 一台ZPM的合金冶炼炉是制作部件必不可少的机器,所以等你制造出ZPM能源仓再来吧.%n%n你可能可以自行解决大部分问题,但请记住,某些材料需要在合金冶炼炉中才能制成,固化,打粉,然后作为另一配方的原料重新投入合金冶炼炉中. 比如: 雷夫化合物需要的哈斯特洛依合金-N, 以及铼和镝.%n%n铼是由非标合金冶炼炉配方制出的,而镝需要稀土(III)或前往废土世界才能制得. 你还需要稀土(II)或稀土(III)中的镱或者再次前往废土世界.[warn]矿脉可能非常难找, 因为它非常稀有.[/warn]你也可以试试通过GT++的研磨机和浮选机从铁铝榴石矿石中提取镱.%n%n玩得开心!%n%n[note]几乎可以肯定,你将需要的比任务要求的多,但一如既往,确切的数量取决于你的仓室/总线数量.[/note]
 
 # Quest: Tier 7 Control Computer
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAKjg.name=7阶火箭控制电脑
